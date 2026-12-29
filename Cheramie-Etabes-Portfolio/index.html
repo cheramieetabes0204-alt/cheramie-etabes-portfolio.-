@@ -1,0 +1,2042 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Cheramie Etabes Portfolio</title>
+<meta name="description" content="Cheramie Etabes: remote sales, operations, healthcare admin, and marketing support for businesses in any time zone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@1&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style>
+/* Layout concept: the page is her design sample. A soft black hero with her portrait in a muted emerald arch. Black, white, emerald, and pastel mint only, so the work supplies the color. */
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --mist: #f5faf7;
+  --stone: #e6f2ec;
+  --tile: #f1f4f2;
+  --lane: #2a2a2a;
+  --black: #161616;
+  --ink: #1a1a1a;
+  --soft: #55605b;
+  --rule: #cfe0d7;
+  --on-dark: #ffffff;
+  --on-dark-soft: #d4ddd8;
+  --emerald: #1f7a5c;
+  --emerald-hover: #27876a;
+  --mint: #cfe9dc;
+  --shadow: rgba(0, 0, 0, .18);
+  --line-dark: rgba(255, 255, 255, .24);
+  --scrim: rgba(22, 22, 22, .84);
+  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --flourish: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --body: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--mist); color: var(--ink); font-family: var(--body); font-size: 1rem; line-height: 1.6; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; color: var(--black); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 5.6vw, 4.25rem); line-height: 1.05; }
+h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+h3 { font-size: 1.375rem; line-height: 1.25; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--emerald); outline-offset: 3px; }
+img { display: block; max-width: 100%; }
+[id] { scroll-margin-top: 84px; }
+
+.gut { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.in { max-width: 1120px; margin-inline: auto; }
+.label { font-size: .75rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--emerald); }
+.lede { font-size: 1.125rem; line-height: 1.55; max-width: 56ch; }
+.measure { max-width: 66ch; }
+
+/* Buttons */
+.btn { display: inline-block; font-size: .9375rem; font-weight: 600; line-height: 1.2; text-decoration: none; color: var(--on-dark); background: var(--black); border: 1px solid var(--black); border-radius: 999px; padding: 13px 24px; transition: background-color .2s ease, color .2s ease; }
+.btn:hover { background: var(--emerald); border-color: var(--emerald); }
+.btn.line { color: var(--black); background: transparent; }
+.btn.line:hover { color: var(--on-dark); background: var(--black); border-color: var(--black); }
+.btn.small { font-size: .875rem; padding: 9px 14px; }
+.btn.gold { color: var(--on-dark); background: var(--emerald); border-color: var(--emerald); }
+.btn.gold:hover { background: var(--emerald-hover); border-color: var(--emerald-hover); }
+.hero .btn.line { color: var(--on-dark); border-color: var(--on-dark-soft); }
+.hero .btn.line:hover { color: var(--black); background: var(--on-dark); border-color: var(--on-dark); }
+
+/* Navigation */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--black); }
+.topnav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--black); border-bottom: 1px solid var(--line-dark); padding-block: 12px; }
+.topnav .in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; }
+.brand { font-family: var(--display); font-weight: 800; letter-spacing: -.02em; font-size: 1.25rem; line-height: 1.2; color: var(--on-dark); text-decoration: none; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: .9375rem; }
+.links a { text-decoration: none; color: var(--on-dark); }
+.links a:hover { color: var(--mint); text-decoration: underline; }
+
+/* Hero */
+.hero { background: var(--black); color: var(--on-dark); padding-block: clamp(36px, 5vw, 64px) 0; overflow-x: clip; }
+.hero h1 { color: var(--on-dark); font-weight: 800; font-size: clamp(2.6rem, 5.6vw, 4.5rem); line-height: 1.02; letter-spacing: -.03em; text-wrap: pretty; }
+.swash { position: absolute; left: 0; bottom: -.1em; width: 100%; height: .2em; overflow: visible; fill: none; stroke: var(--emerald); stroke-width: 4; stroke-linecap: round; }
+.progress { display: none; }
+.hero h1 em { position: relative; display: block; width: fit-content; font-family: var(--flourish); font-weight: 400; font-style: italic; font-size: 1.14em; letter-spacing: -.01em; color: var(--mint); }
+.hero .label { color: var(--mint); }
+.hero .in { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 40px 72px; align-items: end; }
+.intro { display: grid; gap: 20px; padding-bottom: clamp(32px, 5vw, 64px); min-width: 0; }
+.intro .measure { font-size: 1.125rem; line-height: 1.55; color: var(--on-dark-soft); max-width: 56ch; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; padding-block: 14px; border-block: 1px solid var(--line-dark); max-width: 30rem; }
+.facts div { display: grid; gap: 1px; min-width: 0; }
+.facts dd { font-size: .9375rem; line-height: 1.4; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.stage { position: relative; max-width: 24rem; width: 100%; justify-self: end; }
+.face { background: var(--emerald); border-radius: 999px 999px 0 0; overflow: hidden; display: flex; justify-content: center; padding-top: 36px; width: 100%; }
+.face img { width: 88%; height: auto; }
+.pin { position: absolute; width: 33%; height: auto; border-radius: 8px; border: 4px solid var(--on-dark); box-shadow: 0 12px 24px var(--shadow); }
+.pin.a { left: -14%; top: 36%; transform: rotate(-8deg); }
+.pin.b { right: -5%; top: 7%; transform: rotate(7deg); }
+.sticker { position: absolute; right: -4%; bottom: 7%; width: 7.25rem; aspect-ratio: 1; display: grid; place-items: center; padding: 22px; text-align: center; background: var(--mint); color: var(--black); font: 800 .8125rem/1.1 var(--display); transform: rotate(-10deg); clip-path: polygon(50% 0, 60% 11%, 75% 7%, 79% 21%, 93% 25%, 89% 40%, 100% 50%, 89% 60%, 93% 75%, 79% 79%, 75% 93%, 60% 89%, 50% 100%, 40% 89%, 25% 93%, 21% 79%, 7% 75%, 11% 60%, 0 50%, 11% 40%, 7% 25%, 21% 21%, 25% 7%, 40% 11%); }
+
+/* Results */
+.results { background: var(--mint); color: var(--black); padding-block: 28px; }
+.results dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 32px; }
+.results div { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.results dd { font-family: var(--display); font-weight: 800; letter-spacing: -.03em; font-size: clamp(2.5rem, 5vw, 3.75rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.results dt { order: 2; font-size: .9375rem; font-weight: 500; line-height: 1.35; }
+
+/* Design band */
+.studio { background: var(--paper); color: var(--black); padding-block: clamp(44px, 6vw, 72px); }
+.studio > .in { display: grid; gap: 28px; }
+.studio-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 32px; }
+.studio-head > div { display: grid; gap: 8px; flex: 1 1 26rem; min-width: 0; }
+.studio h2 { font-weight: 800; font-size: clamp(2rem, 4.4vw, 3.25rem); }
+.studio-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.studio-row .shot button { border: 3px solid var(--on-dark); border-radius: 8px; overflow: hidden; box-shadow: 0 10px 20px var(--shadow); transition: transform .2s ease; }
+.studio-row .shot:nth-child(odd) button { transform: rotate(-2deg); }
+.studio-row .shot:nth-child(even) button { transform: rotate(2deg) translateY(8px); }
+.studio-row .shot button:hover { transform: none; border-color: var(--on-dark); }
+.studio-row .shot img { aspect-ratio: 4 / 5; object-position: center; }
+@media (max-width: 860px) { .studio-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .studio-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Problems solved */
+.fixes { padding-block: clamp(48px, 7vw, 80px); }
+.fixes > .in { display: grid; gap: 28px; }
+.fix-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.fix { display: flex; flex-direction: column; gap: 10px; height: 100%; background: var(--paper); border-radius: 14px; padding: 22px 20px 20px; text-decoration: none; border-bottom: 4px solid var(--paper); transition: border-color .2s ease; }
+.fix:hover { border-bottom-color: var(--emerald); }
+.fix h3 { font-size: 1.3125rem; }
+.fix p { font-size: .9375rem; line-height: 1.5; }
+.proof { display: grid; gap: 2px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--rule); }
+.proof b { font-family: var(--display); font-weight: 800; letter-spacing: -.02em; font-size: 2.125rem; line-height: 1.05; color: var(--emerald); font-variant-numeric: tabular-nums; }
+.proof span { font-size: .875rem; line-height: 1.4; color: var(--soft); }
+@media (max-width: 960px) { .fix-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .fix-list { grid-template-columns: minmax(0, 1fr); } }
+
+/* One opening moment */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise { from { opacity: .1; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  .intro > * { animation: rise .6s ease-out both; }
+  .intro > :nth-child(2) { animation-delay: .08s; }
+  .intro > :nth-child(3) { animation-delay: .16s; }
+  .intro > :nth-child(4) { animation-delay: .24s; }
+  .intro > :nth-child(5) { animation-delay: .32s; }
+  @keyframes arch { from { transform: scaleY(.55); } to { transform: none; } }
+  .face { transform-origin: bottom; animation: arch .8s .1s cubic-bezier(.2, .8, .2, 1) both; }
+  .face img { animation: rise .8s .35s ease-out both; }
+}
+
+/* Core tools */
+.core { background: var(--stone); padding-block: 16px; }
+.core .in { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; }
+.core p { flex: 1 1 28rem; min-width: 0; font-size: .9375rem; color: var(--soft); }
+.core a { font-size: .9375rem; font-weight: 600; color: var(--black); white-space: nowrap; }
+
+/* Section heading */
+.top { display: grid; gap: 8px; max-width: 46rem; }
+
+/* Expertise */
+.guide { padding-block: clamp(48px, 7vw, 80px); }
+.guide .in { display: grid; gap: 28px; }
+.guide ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 32px; }
+.guide a { display: grid; gap: 4px; height: 100%; padding-top: 14px; border-top: 2px solid var(--black); text-decoration: none; }
+.guide b { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-height: 1.25; color: var(--black); }
+.guide a:hover b { color: var(--emerald); text-decoration: underline; text-decoration-thickness: 1px; }
+.guide span { font-size: .9375rem; line-height: 1.45; color: var(--soft); }
+
+/* Case studies */
+.cases { background: var(--stone); padding-block: clamp(48px, 7vw, 80px); }
+.cases > .in { display: grid; gap: 20px; }
+.cases .top { margin-bottom: 12px; }
+.case { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: clamp(20px, 3.2vw, 36px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px 48px; }
+.case header { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.tools-used { font-size: .875rem; line-height: 1.45; color: var(--soft); }
+.case header a { font-size: .9375rem; font-weight: 500; color: var(--black); margin-top: 4px; }
+.case-body { display: grid; gap: 20px; min-width: 0; }
+.pa { display: grid; gap: 14px; }
+.pa > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 2px 16px; }
+.pa h4 { font-size: .75rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--emerald); line-height: 1.6; padding-top: 2px; }
+.pa p { font-size: .9688rem; line-height: 1.55; }
+.nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.nums div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.nums dd { font-family: var(--display); font-weight: 800; letter-spacing: -.02em; font-size: clamp(2rem, 3.6vw, 2.75rem); line-height: 1.05; color: var(--emerald); font-variant-numeric: tabular-nums; }
+.nums dt { order: 2; font-size: .875rem; line-height: 1.4; color: var(--soft); }
+
+/* Experience sections */
+.ind { padding-block: clamp(48px, 7vw, 80px); }
+.ind:nth-of-type(even) { background: var(--stone); }
+.ind > .in { display: grid; gap: clamp(32px, 4vw, 44px); }
+.head { padding-bottom: 12px; border-bottom: 3px solid var(--emerald); }
+.lead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px 56px; align-items: start; }
+.lead-text { display: grid; gap: 18px; min-width: 0; }
+.roles { display: grid; gap: 16px; min-width: 0; }
+.roles div { display: grid; gap: 1px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.roles div:first-child { padding-top: 0; border-top: 0; }
+.roles b { font-weight: 600; color: var(--black); line-height: 1.35; }
+.roles span { font-size: .875rem; color: var(--soft); }
+.roles p { font-size: .9375rem; line-height: 1.5; margin-top: 4px; }
+.picks { display: grid; gap: 8px; }
+.pick { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font-size: .9375rem; }
+.pick b { font-family: var(--display); font-weight: 800; font-size: 1.875rem; line-height: 1.1; color: var(--black); font-variant-numeric: tabular-nums; }
+
+.sub { display: grid; gap: 16px; min-width: 0; }
+.sub > h3 { padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+
+/* Galleries */
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 16px; }
+.gallery.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gallery.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gallery.one { grid-template-columns: minmax(0, 1fr); }
+.gallery.narrow { max-width: 54rem; }
+.shot { display: grid; gap: 6px; min-width: 0; align-content: start; }
+.shot button { display: block; width: 100%; padding: 0; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--paper); cursor: zoom-in; transition: border-color .2s ease; }
+.shot button:hover { border-color: var(--emerald); }
+.shot img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top; }
+.shot figcaption { font-size: .875rem; line-height: 1.4; color: var(--soft); }
+.shot figcaption b { color: var(--ink); font-weight: 600; }
+.natural img { aspect-ratio: auto; }
+.gallery.uniform .shot img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center; }
+.gallery.uniform .shot.fit img { object-fit: contain; }
+.gallery.contain .shot img { object-fit: contain; object-position: center; }
+.shot.full button { padding: 14px; background: var(--tile); border-color: var(--tile); }
+.shot.full button:hover { border-color: var(--rule); }
+.shot.full img { aspect-ratio: auto; object-fit: contain; }
+.vids { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.vids figure { display: grid; gap: 6px; min-width: 0; }
+.vids video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; background: var(--black); }
+.vids figcaption { font-size: .875rem; line-height: 1.4; color: var(--soft); }
+.vids figcaption b { color: var(--ink); font-weight: 600; }
+
+/* Process */
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 20px; counter-reset: s; }
+.steps li { counter-increment: s; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.steps li::before { content: "Step " counter(s); font-size: .75rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--emerald); }
+.steps h4 { font-size: 1rem; font-weight: 600; line-height: 1.35; color: var(--black); }
+.steps p { font-size: .9375rem; line-height: 1.5; }
+.steps .shot { margin-top: auto; padding-top: 8px; }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 48px; align-items: start; }
+.split ul { padding-left: 1.1em; display: grid; gap: 8px; }
+.split li::marker { color: var(--emerald); }
+
+/* Transaction coordination */
+.tc-part { display: grid; gap: 14px; min-width: 0; }
+.tc-part > h4 { font-family: var(--display); font-weight: 700; font-size: 1.125rem; line-height: 1.3; color: var(--black); }
+.deal-types { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.deal-type { display: flex; flex-direction: column; gap: 8px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 18px; min-width: 0; }
+.deal-type b { font-family: var(--display); font-size: 1.125rem; line-height: 1.25; color: var(--black); }
+.deal-type p { font-size: .9375rem; line-height: 1.5; }
+.tag { align-self: flex-start; font-size: .75rem; font-weight: 600; line-height: 1.2; padding: 4px 9px; border-radius: 999px; background: var(--mint); color: var(--black); }
+.tag.soft { background: var(--stone); }
+.doc-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 24px; }
+.doc-list li { padding-block: 8px; border-bottom: 1px solid var(--rule); font-size: .9375rem; line-height: 1.4; min-width: 0; }
+
+/* Sample tracker */
+.tracker { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; background: var(--black); border-radius: 14px; padding: 12px; min-width: 0; }
+.lane { display: grid; gap: 8px; align-content: start; background: var(--lane); border-radius: 10px; padding: 10px; min-width: 0; }
+.lane-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 2px 4px; color: var(--on-dark); font-size: .875rem; font-weight: 600; }
+.lane-head span { color: var(--on-dark-soft); font-weight: 500; font-variant-numeric: tabular-nums; }
+.tcard { display: grid; gap: 3px; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--paper); border-radius: 8px; padding: 10px; cursor: pointer; }
+.tcard:hover, .tcard[aria-pressed="true"] { border-color: var(--emerald); }
+.tcard b { font-size: .9375rem; font-weight: 600; line-height: 1.3; color: var(--black); }
+.tcard span { font-size: .8125rem; line-height: 1.35; color: var(--soft); font-variant-numeric: tabular-nums; }
+.tcard .tally { margin-top: 4px; font-weight: 600; color: var(--emerald); }
+.file-card { display: grid; gap: 16px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 18px; min-width: 0; }
+.file-head { display: grid; gap: 4px; }
+.file-head .tag { justify-self: start; color: var(--black); }
+.file-head b { font-family: var(--display); font-size: 1.25rem; line-height: 1.2; color: var(--black); }
+.file-head span { font-size: .875rem; color: var(--soft); }
+.checks { display: grid; gap: 6px; }
+.checks-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: .875rem; font-weight: 600; color: var(--black); }
+.checks-head span { color: var(--soft); font-weight: 500; font-variant-numeric: tabular-nums; }
+.bar { height: 6px; border-radius: 999px; background: var(--stone); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--emerald); transition: width .25s ease; }
+.checks label { display: flex; align-items: flex-start; gap: 8px; padding-block: 3px; font-size: .9063rem; line-height: 1.35; cursor: pointer; }
+.checks input { flex: none; width: 16px; height: 16px; margin: 2px 0 0; accent-color: var(--emerald); }
+.checks input:checked + span { color: var(--soft); text-decoration: line-through; }
+.tracker-note { font-size: .875rem; line-height: 1.45; color: var(--soft); max-width: 72ch; }
+@media (max-width: 960px) { .tracker { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 700px) { .deal-types, .board { grid-template-columns: minmax(0, 1fr); } .doc-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+
+
+/* Healthcare workflow illustrations */
+.mock-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 16px; align-items: start; }
+.mock { display: grid; gap: 8px; min-width: 0; }
+.screen { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 24px var(--shadow); min-width: 0; }
+.screen-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; background: var(--black); color: var(--on-dark); font-size: .8125rem; font-weight: 600; }
+.screen-bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--line-dark); flex: none; }
+.screen-bar span { margin-left: 6px; }
+.screen-body { padding: 16px; display: grid; gap: 12px; font-size: .875rem; line-height: 1.4; }
+.pt { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+.pt b { font-size: 1rem; color: var(--black); }
+.pt span { color: var(--soft); }
+.state { display: inline-block; align-self: flex-start; height: fit-content; font-size: .75rem; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: var(--mint); color: var(--black); white-space: nowrap; }
+.state.wait { background: var(--stone); }
+.state.alert { background: var(--black); color: var(--on-dark); }
+.benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; }
+.benefits div { background: var(--tile); border-radius: 8px; padding: 9px 10px; display: grid; gap: 1px; min-width: 0; }
+.benefits dt { font-size: .75rem; color: var(--soft); }
+.benefits dd { font-weight: 600; color: var(--black); font-variant-numeric: tabular-nums; }
+.note-line { display: flex; gap: 8px; align-items: flex-start; font-size: .8125rem; color: var(--soft); }
+.screen-table { overflow-x: auto; }
+.screen-table table { min-width: 460px; font-size: .8125rem; }
+.screen-table th { font-size: .6875rem; padding: 0 10px 6px 0; border-bottom-width: 1px; }
+.screen-table td { padding: 8px 10px 8px 0; white-space: normal; color: var(--ink); }
+.screen-table td:first-child { color: var(--ink); white-space: normal; }
+.mock figcaption { font-size: .8125rem; color: var(--soft); line-height: 1.4; }
+@media (max-width: 860px) { .mock-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .screen-table table { min-width: 0; } .screen-table th:nth-child(3), .screen-table td:nth-child(3) { display: none; } }
+
+/* Cecille's phone stats */
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 54rem; }
+.phone { display: grid; gap: 8px; min-width: 0; }
+.phone-body { position: relative; background: #0d0d0d; border-radius: 34px; padding: 10px; box-shadow: 0 14px 28px var(--shadow); }
+.phone-body::before { content: ""; position: absolute; top: 14px; left: 50%; width: 32%; height: 16px; transform: translateX(-50%); background: #0d0d0d; border-radius: 999px; z-index: 1; }
+.phone-screen { background: #1c1e21; color: #e4e6eb; border-radius: 26px; padding: 40px 14px 18px; display: grid; gap: 12px; align-content: start; aspect-ratio: 9 / 13; font-size: .8125rem; line-height: 1.35; }
+.phone-screen h4 { font-size: .9375rem; font-weight: 600; color: #ffffff; }
+.phone-screen .sub-l { font-size: .75rem; color: #a8adb4; }
+.ph-tile { background: #26292d; border-radius: 12px; padding: 10px 12px; display: grid; gap: 2px; }
+.ph-tile b { font-family: var(--display); font-weight: 800; font-size: 1.75rem; line-height: 1.05; color: #ffffff; font-variant-numeric: tabular-nums; }
+.ph-tile.big b { font-size: 2.25rem; color: var(--mint); }
+.ph-tile span { font-size: .75rem; color: #a8adb4; }
+.donut { width: 62%; aspect-ratio: 1; margin: 6px auto 0; border-radius: 50%; background: conic-gradient(var(--mint) 0 74.7%, var(--emerald) 74.7% 100%); display: grid; place-items: center; }
+.donut::after { content: ""; width: 64%; aspect-ratio: 1; border-radius: 50%; background: #1c1e21; grid-area: 1 / 1; }
+.donut b { grid-area: 1 / 1; z-index: 1; font-family: var(--display); font-weight: 800; font-size: 1.5rem; color: #ffffff; }
+.legend { display: grid; gap: 6px; }
+.legend span { display: flex; align-items: center; gap: 8px; }
+.legend i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.bars { display: grid; gap: 12px; }
+.bars div { display: grid; gap: 5px; }
+.bars p { gap: 8px; }
+.bars p { display: flex; justify-content: space-between; font-size: .8125rem; }
+.bars p b { font-weight: 600; color: #ffffff; font-variant-numeric: tabular-nums; }
+.bars s { display: block; height: 8px; border-radius: 999px; background: #33363b; overflow: hidden; text-decoration: none; }
+.bars s i { display: block; height: 100%; background: var(--mint); border-radius: 999px; }
+.phone figcaption { font-size: .875rem; color: var(--soft); line-height: 1.4; }
+.phone figcaption b { color: var(--ink); font-weight: 600; }
+@media (max-width: 760px) { .phones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .phones { grid-template-columns: minmax(0, 1fr); max-width: 300px; margin-inline: auto; } }
+
+/* Cecille's design tiles */
+.dtiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 16px; }
+.dtiles.reels { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 46rem; }
+.dtile { display: grid; gap: 6px; min-width: 0; align-content: start; }
+.dtile .frame { position: relative; background: var(--tile); border-radius: 8px; padding: 14px; cursor: pointer; }
+.vplay { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border: 0; border-radius: 50%; background: rgba(22, 22, 22, .72); color: #fff; display: grid; place-items: center; cursor: pointer; transition: opacity .2s ease, transform .2s ease; }
+.vplay svg { width: 22px; height: 22px; margin-left: 3px; fill: currentColor; }
+.vplay:hover { background: var(--emerald); transform: scale(1.06); }
+.frame.playing .vplay { opacity: 0; pointer-events: none; }
+.frame.playing:hover .vplay { opacity: 0; }
+.vsound { position: absolute; right: 22px; bottom: 22px; display: flex; align-items: center; gap: 6px; border: 0; border-radius: 999px; padding: 7px 11px 7px 9px; background: rgba(22, 22, 22, .78); color: #fff; font: 600 .75rem/1 var(--body); cursor: pointer; transition: background-color .2s ease, transform .2s ease; }
+.vsound svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vsound:hover { transform: scale(1.05); }
+.vsound[aria-pressed="true"] { background: var(--emerald); }
+.vsound .on-i, .vsound[aria-pressed="true"] .off-i { display: none; }
+.vsound[aria-pressed="true"] .on-i { display: block; }
+.sound-hint { font-size: .875rem; color: var(--soft); margin-top: -4px; }
+@media (max-width: 520px) { .vsound span { display: none; } .vsound { padding: 8px; right: 20px; bottom: 20px; } }
+.dtile video { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; border-radius: 6px; background: var(--tile); }
+.dtiles.reels video { aspect-ratio: 9 / 16; }
+.dtile figcaption { font-size: .875rem; line-height: 1.4; color: var(--soft); }
+.dtile figcaption b { color: var(--ink); font-weight: 600; }
+.sub-label { font-size: .75rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--emerald); margin-top: 8px; }
+@media (max-width: 860px) { .dtiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dtiles.reels { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .dtiles.reels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Testimonials */
+.praise { background: var(--black); color: var(--on-dark); padding-block: clamp(48px, 7vw, 80px); }
+.praise > .in { display: grid; gap: 28px; }
+.praise h2 { color: var(--on-dark); }
+.praise .top p { color: var(--on-dark-soft); }
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.quote { display: flex; flex-direction: column; gap: 16px; background: var(--paper); color: var(--ink); border-radius: 14px; padding: 24px; min-width: 0; }
+.quote blockquote { margin: 0; font-size: 1.0625rem; line-height: 1.55; }
+.quote blockquote::before { content: "\201C"; display: block; font-family: var(--flourish); font-size: 4rem; line-height: .6; color: var(--emerald); margin-bottom: 8px; }
+.quote figcaption { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--rule); display: grid; gap: 2px; }
+.quote figcaption b { font-weight: 600; color: var(--black); }
+.quote figcaption span { font-size: .875rem; color: var(--soft); }
+.proof-shot { display: grid; gap: 6px; max-width: 40rem; }
+.proof-shot img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line-dark); }
+.proof-shot figcaption { font-size: .875rem; color: var(--on-dark-soft); }
+@media (max-width: 860px) { .quotes { grid-template-columns: minmax(0, 1fr); } }
+
+/* Work history */
+.history { padding-block: clamp(48px, 7vw, 80px); background: var(--stone); }
+.history .in { display: grid; gap: 24px; }
+.table { overflow-x: auto; }
+table { width: 100%; min-width: 780px; border-collapse: collapse; font-size: .9375rem; line-height: 1.4; }
+th { text-align: left; font-size: .75rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--emerald); padding: 0 16px 8px 0; border-bottom: 2px solid var(--black); }
+td { padding: 11px 16px 11px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--soft); }
+td b { font-weight: 600; color: var(--black); }
+
+/* Tools page */
+.toolpage { padding-block: clamp(40px, 6vw, 72px); }
+.toolpage > .in { display: grid; gap: clamp(32px, 5vw, 48px); }
+.toolhead { display: grid; gap: 10px; max-width: 44rem; }
+.toolhead h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); }
+.toolgroup { display: grid; gap: 14px; }
+.toolgroup h2 { font-size: clamp(1.375rem, 2.6vw, 1.75rem); padding-bottom: 8px; border-bottom: 2px solid var(--black); }
+.toollist { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 32px; }
+.toollist li { display: grid; gap: 1px; align-content: start; padding-block: 10px; border-bottom: 1px solid var(--rule); min-width: 0; }
+.toollist b { font-weight: 600; color: var(--black); line-height: 1.35; }
+.toollist span { font-size: .875rem; line-height: 1.4; color: var(--soft); }
+.toolpage .btn, .ind .btn { justify-self: start; }
+
+/* Contact */
+.contact { background: var(--black); color: var(--on-dark); padding-block: clamp(48px, 7vw, 80px); }
+.contact .in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px 64px; align-items: start; }
+.contact h2 { color: inherit; }
+.contact .note { margin-block: 12px 22px; max-width: 46ch; color: var(--on-dark-soft); }
+.contact dl { display: grid; gap: 16px; min-width: 0; }
+.contact dt { font-size: .75rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--on-dark-soft); }
+.contact dd { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: 1.0625rem; overflow-wrap: anywhere; }
+.contact dd a { font-size: .9375rem; }
+.copy { font: 600 .75rem var(--body); color: var(--on-dark); background: none; border: 1px solid var(--on-dark-soft); border-radius: 2px; padding: 4px 9px; cursor: pointer; }
+
+dialog { border: 0; padding: 0; background: var(--paper); max-width: min(94vw, 1100px); max-height: 92vh; }
+dialog::backdrop { background: var(--scrim); }
+dialog img { max-height: 80vh; margin-inline: auto; }
+dialog form { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 10px 14px; font-size: .875rem; }
+dialog button { font: 600 .8125rem var(--body); background: var(--black); color: var(--on-dark); border: 0; border-radius: 2px; padding: 8px 12px; cursor: pointer; flex: none; }
+
+@media (max-width: 860px) {
+  .hero .in, .lead, .split, .contact .in, .case { grid-template-columns: minmax(0, 1fr); }
+  .intro { padding-bottom: 0; }
+  .stage { justify-self: center; }
+  .guide ol, .steps, .gallery.three, .toollist, .gallery, .results dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery.one { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .topnav { position: static; }
+  .links { order: 3; width: 100%; font-size: .875rem; }
+}
+@media (max-width: 520px) {
+  .guide ol, .steps, .toollist, .gallery.two, .vids, .nums, .facts { grid-template-columns: minmax(0, 1fr); }
+  .pa > div { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .shot button, .studio-row .shot button { transition: none; }
+}
+
+/* Effects: everything is fully visible without them */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes fan { from { transform: rotate(0) translateY(26px); opacity: .2; } }
+  @keyframes slide { to { transform: translateX(-50%); } }
+  .swash path { stroke-dasharray: 1; animation: draw .9s .7s ease-out both; }
+  .inview { animation: rise .7s var(--d, 0s) ease-out backwards; }
+  .studio-row .shot.inview { animation: none; }
+  .studio-row .shot.inview button { animation: fan .7s var(--d, 0s) cubic-bezier(.2, .8, .2, 1) backwards; }
+
+  .fx .progress { display: block; position: fixed; top: env(safe-area-inset-top, 0px); left: 0; right: 0; height: 3px; z-index: 40; background: var(--mint); transform: scaleX(0); transform-origin: left; }
+
+  .fx .ticker { flex: 1 1 28rem; min-width: 0; overflow: hidden; }
+  .fx .track { display: flex; width: max-content; animation: slide 55s linear infinite; }
+  .fx .track p { flex: none; white-space: nowrap; padding-right: 3rem; }
+  .fx .ticker:hover .track { animation-play-state: paused; }
+
+  .btn { transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px var(--shadow); }
+  .fix { transition: transform .25s ease, box-shadow .25s ease, border-color .2s ease; }
+  .fix:hover { transform: translateY(-6px); box-shadow: 0 16px 30px var(--shadow); }
+  .case { transition: transform .25s ease, box-shadow .25s ease; }
+  .case:hover { transform: translateY(-4px); box-shadow: 0 16px 34px var(--shadow); }
+  .guide a { transition: transform .2s ease; }
+  .guide a:hover { transform: translateX(6px); }
+  .toollist li { transition: transform .2s ease; }
+  .toollist li:hover { transform: translateX(4px); }
+  .shot img { transition: transform .4s ease; }
+  .shot button:hover img { transform: scale(1.04); }
+  .studio-row .shot button { position: relative; transition: transform .25s ease, box-shadow .25s ease; }
+  .studio-row .shot button:hover { transform: rotate(0) scale(1.07); z-index: 2; box-shadow: 0 18px 32px var(--shadow); }
+}
+/* Projects page */
+.workpage { padding-block: clamp(40px, 6vw, 72px); background: var(--stone, var(--mist)); }
+.workpage > .in { display: grid; gap: clamp(28px, 4vw, 44px); }
+.workhead { display: grid; gap: 14px; }
+.workhead h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); }
+.wgroup { display: grid; gap: 16px; }
+.wgroup[hidden] { display: none; }
+.wgroup > header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 18px; border-bottom: 1px solid var(--rule); padding-bottom: 10px; }
+.wgroup h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); }
+.wgroup header p { color: var(--soft); font-size: .9375rem; max-width: 40rem; }
+.wsub { font: 700 .8125rem/1 var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--emerald); margin-top: 6px; }
+.wgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 16px; }
+.wgrid .shot button { display: block; width: 100%; padding: 12px; border: 0; border-radius: 8px; background: var(--tile); cursor: zoom-in; }
+.wgrid .shot img { width: 100%; aspect-ratio: 4 / 5; object-fit: contain; border-radius: 4px; transition: transform .3s ease; }
+.wgrid .shot button:hover img { transform: scale(1.03); }
+.wgrid .shot figcaption { font-size: .875rem; color: var(--soft); }
+.wgrid .shot figcaption b { color: var(--black); }
+.wvids { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.wvids .dtile video { aspect-ratio: 4 / 5; }
+.wvids.reels { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 46rem; }
+.wvids.reels .dtile video { aspect-ratio: 9 / 16; }
+.nlwrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(20px, 3.5vw, 48px); align-items: start; }
+.nlframe { background: var(--black); border-radius: 16px; padding: 14px; box-shadow: 0 18px 40px var(--shadow); }
+.nlbar { display: flex; gap: 6px; padding: 2px 4px 12px; }
+.nlbar i { width: 10px; height: 10px; border-radius: 50%; background: #555; }
+.nlscroll { height: min(640px, 75vh); overflow-y: auto; border-radius: 8px; background: #fff; overscroll-behavior: contain; }
+.nlscroll img { display: block; width: 100%; }
+.nlside { display: grid; gap: 14px; }
+.nlside h3 { font-size: clamp(1.375rem, 2.4vw, 1.75rem); }
+.nlside ul { display: grid; gap: 8px; padding-left: 1.1rem; color: var(--ink); }
+.nlside .tagline { font-size: .875rem; color: var(--soft); }
+.nlside .tag { justify-self: start; }
+.wother { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.wcard { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 20px; display: grid; gap: 10px; align-content: start; }
+.wcard .tag { justify-self: start; }
+.wcard h3 { font-size: 1.25rem; }
+.wcard p { color: var(--soft); font-size: .9375rem; }
+.wcard b.big { font: 800 2rem/1 var(--display); color: var(--emerald); letter-spacing: -.02em; }
+.wcard a { font-weight: 600; color: var(--emerald); }
+@media (max-width: 980px) { .wgrid, .wvids, .wvids.reels { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; } .nlwrap { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 720px) { .wother { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .wgrid, .wvids, .wvids.reels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; } }
+
+/* Page views */
+.pageback { background: var(--mist); border-bottom: 1px solid var(--rule); }
+.pageback .in { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding-block: 14px; }
+.pageback a { font-weight: 600; color: var(--emerald); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.pageback a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.pageback .crumb { color: var(--soft); font-size: .9375rem; }
+.pageback .crumb b { color: var(--black); font-weight: 600; }
+[data-page] .pagebody > :not([hidden]), [data-page] #tools:not([hidden]), [data-page] #contact { scroll-margin-top: 80px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pg-in [data-pgshow] { animation: rise .5s ease-out both; }
+}
+
+/* AI drama pages */
+.aipages { display: grid; gap: 18px; margin-top: 12px; }
+.aipages > h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.ai-total { background: var(--black); color: var(--on-dark); border-radius: 18px; padding: clamp(22px, 3.4vw, 36px); display: grid; gap: 18px; }
+.ai-total dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 24px; }
+.ai-total dl div { display: grid; gap: 2px; min-width: 0; }
+.ai-total dd { order: -1; font: 800 clamp(2rem, 4.4vw, 3.25rem)/1 var(--display); color: var(--mint); letter-spacing: -.03em; }
+.ai-total dt { font-size: .875rem; color: var(--on-dark-soft); }
+.ai-total p { font-size: .875rem; color: var(--on-dark-soft); border-top: 1px solid var(--line-dark); padding-top: 14px; }
+.ai-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.aicard { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.aicard img { width: 100%; aspect-ratio: 1000 / 316; object-fit: cover; }
+.aicard .body { display: grid; gap: 12px; align-content: start; padding: 18px 18px 20px; }
+.aicard h4 { font: 700 1.25rem/1.2 var(--display); color: var(--black); letter-spacing: -.01em; }
+.aicard .tagline { font-size: .875rem; color: var(--soft); margin-top: -8px; }
+.aicard dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+.aicard dl div { display: grid; min-width: 0; }
+.aicard dd { order: -1; font: 700 1.25rem/1.15 var(--display); color: var(--emerald); }
+.aicard dt { font-size: .8125rem; color: var(--soft); }
+.aicard .top-post { font-size: .875rem; background: var(--mist); border-radius: 8px; padding: 9px 12px; }
+.aicard .top-post b { color: var(--black); }
+@media (max-width: 860px) { .ai-grid { grid-template-columns: minmax(0, 1fr); max-width: 34rem; } .ai-total dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: no-preference) { .aicard { transition: transform .25s ease, box-shadow .25s ease; } .aicard:hover { transform: translateY(-5px); box-shadow: 0 16px 30px var(--shadow); } .aicard img { transition: transform .5s ease; } .aicard:hover img { transform: scale(1.04); } }
+
+/* Effects layer 2 */
+.hero { position: relative; isolation: isolate; overflow: clip; }
+.hero .in { position: relative; z-index: 1; }
+.badge { position: absolute; z-index: 2; display: flex; align-items: center; gap: 8px; font: 600 .8125rem/1.2 var(--body); color: var(--black); background: var(--paper); border-radius: 999px; padding: 9px 14px 9px 10px; box-shadow: 0 12px 28px rgba(0, 0, 0, .3); white-space: nowrap; }
+.badge i { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--mint); color: var(--emerald); font-style: normal; font-weight: 800; font-size: .75rem; }
+.badge.b1 { top: 22%; left: -14%; }
+.badge.b2 { top: 50%; right: -8%; }
+.badge.b3 { bottom: 12%; left: -6%; }
+.cursor { display: none; }
+@media (max-width: 860px) { .badge.b1 { left: -4%; } .badge.b2 { right: -2%; } .badge.b3 { left: 0; } }
+@media (max-width: 420px) { .badge { font-size: .75rem; padding: 7px 11px 7px 8px; } }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes drift1 { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(60px, 40px) scale(1.15); } }
+  @keyframes drift2 { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(-50px, -30px) scale(.9); } }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @keyframes pop { from { opacity: 0; transform: scale(.6) translateY(10px); } }
+  @keyframes wipe { from { clip-path: inset(0 100% 0 0 round 8px); } to { clip-path: inset(0 0 0 0 round 8px); } }
+  @keyframes ripple { to { transform: translate(-50%, -50%) scale(1); opacity: 0; } }
+  .hero::before, .hero::after { content: ""; position: absolute; z-index: 0; border-radius: 50%; filter: blur(70px); pointer-events: none; }
+  .hero::before { width: 420px; height: 420px; left: -120px; top: -80px; background: rgba(31, 122, 92, .45); animation: drift1 16s ease-in-out infinite; }
+  .hero::after { width: 360px; height: 360px; right: 8%; bottom: -120px; background: rgba(207, 233, 220, .22); animation: drift2 19s ease-in-out infinite; }
+  .badge { animation: pop .6s cubic-bezier(.2, .9, .3, 1.3) both, bob 5s ease-in-out infinite; }
+  .badge.b1 { animation-delay: .9s, 1.5s; }
+  .badge.b2 { animation-delay: 1.1s, 2.4s; }
+  .badge.b3 { animation-delay: 1.3s, 3.1s; }
+  .fx .top h2 { width: fit-content; background: linear-gradient(var(--mint), var(--mint)) no-repeat 0 92% / 0% .34em; transition: background-size .9s .35s cubic-bezier(.6, 0, .2, 1); }
+  .fx .top.inview h2 { background-size: 100% .34em; }
+  .fx .gallery > .shot.inview button, .fx .vids > figure.inview video { animation: wipe .9s var(--d, 0s) cubic-bezier(.7, 0, .2, 1) both; }
+  .btn { position: relative; overflow: hidden; }
+  .btn.gold::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .45) 50%, transparent 70%); transform: translateX(-120%); pointer-events: none; }
+  .btn.gold:hover::after { transform: translateX(120%); transition: transform .7s ease; }
+  .rip { position: absolute; width: 260px; height: 260px; border-radius: 50%; background: rgba(255, 255, 255, .35); transform: translate(-50%, -50%) scale(0); pointer-events: none; animation: ripple .6s ease-out forwards; }
+  .fix { transform-style: preserve-3d; }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .cursor { display: block; position: fixed; left: 0; top: 0; z-index: 60; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 2px solid var(--emerald); border-radius: 50%; pointer-events: none; opacity: 0; transition: opacity .2s ease, width .2s ease, height .2s ease, margin .2s ease, background-color .2s ease, border-color .2s ease; }
+  .cursor.on { opacity: .9; }
+  .cursor.big { width: 56px; height: 56px; margin: -28px 0 0 -28px; background: rgba(207, 233, 220, .25); border-color: var(--mint); }
+}
+
+/* Interactive layer */
+.finder { background: var(--paper); padding-block: clamp(48px, 7vw, 80px); }
+.finder .in { display: grid; gap: 22px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 600 .9375rem var(--body); color: var(--black); background: var(--mist); border: 1px solid var(--rule); border-radius: 999px; padding: 10px 16px; cursor: pointer; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+.chip:hover { border-color: var(--emerald); }
+.chip[aria-selected="true"], .chip[aria-pressed="true"] { background: var(--black); color: var(--on-dark); border-color: var(--black); }
+.fpanel { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px 48px; background: var(--black); color: var(--on-dark); border-radius: 18px; padding: clamp(22px, 3.4vw, 40px); }
+.fpanel h3 { color: var(--on-dark); font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.fpanel ul { list-style: none; padding: 0; display: grid; gap: 10px; margin-top: 18px; }
+.fpanel li { position: relative; padding-left: 26px; color: var(--on-dark-soft); }
+.fpanel li::before { content: ""; position: absolute; left: 0; top: .5em; width: 12px; height: 12px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px rgba(207, 233, 220, .18); }
+.fpanel aside { display: grid; align-content: space-between; gap: 22px; border-left: 1px solid var(--line-dark); padding-left: clamp(0px, 3vw, 40px); }
+.fpanel aside b { display: block; font: 800 clamp(2.75rem, 6vw, 4rem)/1 var(--display); color: var(--mint); letter-spacing: -.03em; }
+.fpanel aside span { color: var(--on-dark-soft); }
+.fpanel .acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.fpanel .btn.line { color: var(--on-dark); border-color: var(--on-dark-soft); }
+.fpanel .btn.line:hover { color: var(--black); background: var(--on-dark); }
+.casechips { margin-bottom: 4px; }
+.case[hidden] { display: none; }
+.toolsearch { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 8px; }
+.toolsearch input { font: 500 1rem var(--body); flex: 1 1 18rem; max-width: 30rem; padding: 13px 18px; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); }
+.toolsearch input:focus { outline: 2px solid var(--emerald); outline-offset: 2px; }
+.tcount { font-size: .875rem; color: var(--soft); }
+.toollist li[hidden], .toolgroup[hidden] { display: none; }
+.toollist mark { background: var(--mint); color: inherit; border-radius: 3px; padding: 0 2px; }
+.tnone { color: var(--soft); }
+.rot { display: inline-block; color: var(--mint); font-weight: 600; transition: opacity .3s ease, transform .3s ease; }
+.rot.out { opacity: 0; transform: translateY(6px); }
+.facts { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 38rem; }
+.links a.on { color: var(--mint); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.totop { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 30; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--emerald); color: var(--on-dark); font-size: 1.25rem; cursor: pointer; box-shadow: 0 10px 24px var(--shadow); opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .25s ease, transform .25s ease, background-color .2s ease; }
+.totop.show { opacity: 1; transform: none; pointer-events: auto; }
+.totop:hover { background: var(--emerald-hover); }
+dialog .znav { display: flex; gap: 6px; align-items: center; }
+dialog .znav button[type="button"] { background: var(--mist); color: var(--black); border: 1px solid var(--rule); min-width: 40px; }
+dialog .znav button[type="button"]:hover { background: var(--mint); }
+#zoom-img { touch-action: pan-y; }
+@media (hover: hover) and (pointer: fine) {
+  .fix:hover, .case:hover { background-image: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(207, 233, 220, .55), transparent 60%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stage { transition: transform .25s ease-out; will-change: transform; }
+  .fpanel.swap { animation: rise .45s ease-out both; }
+  .case.swap { animation: rise .45s ease-out both; }
+}
+@media (prefers-reduced-motion: reduce) { .rot, .totop, .chip { transition: none; } }
+@media (max-width: 860px) {
+  .fpanel { grid-template-columns: minmax(0, 1fr); }
+  .fpanel aside { border-left: 0; border-top: 1px solid var(--line-dark); padding: 20px 0 0; }
+}
+@media (max-width: 520px) { .facts { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<nav class="topnav gut" aria-label="Site">
+  <div class="in">
+    <a class="brand" href="#about">Cheramie Etabes</a>
+    <div class="links">
+      <a href="#case-studies">Case studies</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#design">Design</a>
+      <a href="#tools">Tools</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn gold small" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a call</a>
+  </div>
+</nav>
+
+<div class="pageback gut" id="pageback" hidden><div class="in"><a href="#about"><span aria-hidden="true">&larr;</span> Back to home</a><span class="crumb">Home / <b id="crumb"></b></span></div></div>
+
+<div id="home" class="pagebody">
+<header class="hero gut" id="about">
+  <div class="in">
+    <div class="intro">
+      <p class="label">Cheramie Etabes · Remote sales, operations, healthcare admin, and design</p>
+      <h1>You run the business. <em>I keep it moving.<svg class="swash" viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 11 C 70 3, 190 2, 297 8"/></svg></em></h1>
+      <p class="measure">I follow up with your leads, keep deals and bookings on track, and handle the daily work that slows you down. I bring 7+ years of remote experience across real estate, healthcare, hospitality, sales, e-commerce, marketing, and graphic design.</p>
+      <dl class="facts">
+        <div><dt class="label">Location</dt><dd>Philippines</dd></div>
+        <div><dt class="label">Hours</dt><dd>Any time zone</dd></div>
+        <div><dt class="label">Focus</dt><dd><span class="rot" data-words="Lead follow-up|Insurance verification|Deal coordination|Appointment setting|Social media and design|CRM automation">Lead follow-up</span></dd></div>
+      </dl>
+      <div class="actions">
+        <a class="btn gold" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a discovery call</a>
+        <a class="btn line" href="#finder">Find the help you need</a>
+      </div>
+    </div>
+    <div class="stage">
+      <span class="badge b1" aria-hidden="true"><i>✓</i>HIPAA certified</span><span class="badge b2" aria-hidden="true"><i>↑</i>150+ deals dispositioned</span><span class="badge b3" aria-hidden="true"><i>7+</i>Years remote</span>
+      <div class="face"><img src="img/portrait.png" alt="Portrait of Cheramie Etabes in a gray blazer, holding a laptop"></div>
+    </div>
+  </div>
+</header>
+
+<section class="results gut" aria-label="Results">
+  <div class="in">
+    <dl>
+      <div><dd>150+</dd><dt>Deals dispositioned at Lot of Land, Inc.</dt></div>
+      <div><dd>200+</dd><dt>Outbound calls per day while achieving targets</dt></div>
+      <div><dd>9.9K</dd><dt>Facebook reach for a client page in 28 days, up 261%</dt></div>
+      <div><dd>98%</dd><dt>Client satisfaction rate</dt></div>
+    </dl>
+  </div>
+</section>
+
+<section class="finder gut" id="finder" aria-labelledby="finder-title">
+  <div class="in">
+    <div class="top"><h2 id="finder-title">What do you need help with?</h2><p>Pick an area to see what I can take off your plate and the proof behind it.</p></div>
+    <div class="chips" role="tablist" aria-label="Areas of support"><button class="chip" type="button" role="tab" id="ft-re" aria-controls="fp-re" aria-selected="true">Real estate and land</button><button class="chip" type="button" role="tab" id="ft-hc" aria-controls="fp-hc" aria-selected="false" tabindex="-1">Healthcare admin</button><button class="chip" type="button" role="tab" id="ft-sa" aria-controls="fp-sa" aria-selected="false" tabindex="-1">Sales and appointments</button><button class="chip" type="button" role="tab" id="ft-sm" aria-controls="fp-sm" aria-selected="false" tabindex="-1">Social media and design</button><button class="chip" type="button" role="tab" id="ft-op" aria-controls="fp-op" aria-selected="false" tabindex="-1">Operations and automation</button><button class="chip" type="button" role="tab" id="ft-hs" aria-controls="fp-hs" aria-selected="false" tabindex="-1">Hospitality and sourcing</button></div>
+    <div class="fpanel" role="tabpanel" id="fp-re" aria-labelledby="ft-re"><div><p class="label" style="color:var(--mint)">Real estate and land</p><h3>Deals moved from listing to close</h3><ul><li>Build and qualify buyer lists</li><li>Present and negotiate deals with buyers and agents</li><li>Move contracts through closing with title</li><li>Request and verify parcel records for due diligence</li></ul></div><aside><div><b>150+</b><span>deals dispositioned at Lot of Land, Inc.</span></div><div class="acts"><a class="btn gold small" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a call</a><a class="btn line small" href="#real-estate">See the work</a></div></aside></div><div class="fpanel" role="tabpanel" id="fp-hc" aria-labelledby="ft-hc" hidden><div><p class="label" style="color:var(--mint)">Healthcare admin</p><h3>Patients covered, records accurate</h3><ul><li>Verify eligibility and benefits by phone and payer portals</li><li>Request and track authorizations</li><li>Log results in TherapyNotes and AdvancedMD</li><li>Post insurance and private-pay payments</li></ul></div><aside><div><b>3+</b><span>years of insurance verification and authorization work, HIPAA certified</span></div><div class="acts"><a class="btn gold small" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a call</a><a class="btn line small" href="#healthcare">See the work</a></div></aside></div><div class="fpanel" role="tabpanel" id="fp-sa" aria-labelledby="ft-sa" hidden><div><p class="label" style="color:var(--mint)">Sales and appointments</p><h3>More conversations on your calendar</h3><ul><li>Outbound cold calling for new leads</li><li>Appointment setting by phone and DM</li><li>Qualifying each prospect before the booking</li><li>Keeping CRM records current</li></ul></div><aside><div><b>200+</b><span>calls per day while achieving targets</span></div><div class="acts"><a class="btn gold small" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a call</a><a class="btn line small" href="#sales">See the work</a></div></aside></div><div class="fpanel" role="tabpanel" id="fp-sm" aria-labelledby="ft-sm" hidden><div><p class="label" style="color:var(--mint)">Social media and design</p><h3>A page people actually see</h3><ul><li>Page setup and branding</li><li>Post and reel design, scheduling, and publishing</li><li>Engagement and analytics</li><li>Paid ads</li></ul></div><aside><div><b>2.0K</b><span>followers on a client page, up from 134</span></div><div class="acts"><a class="btn gold small" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a call</a><a class="btn line small" href="#marketing">See the work</a></div></aside></div><div class="fpanel" role="tabpanel" id="fp-op" aria-labelledby="ft-op" hidden><div><p class="label" style="color:var(--mint)">Operations and automation</p><h3>Follow-ups that never slip</h3><ul><li>GoHighLevel workflows, pipelines, funnels, and snapshots</li><li>Follow Up Boss automations and action plans</li><li>SMS drip campaigns in Smarter Contact</li><li>Tagging, data hygiene, and pipeline reporting</li></ul></div><aside><div><b>14</b><span>action plans built in Follow Up Boss</span></div><div class="acts"><a class="btn gold small" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a call</a><a class="btn line small" href="#operations">See the work</a></div></aside></div><div class="fpanel" role="tabpanel" id="fp-hs" aria-labelledby="ft-hs" hidden><div><p class="label" style="color:var(--mint)">Hospitality and sourcing</p><h3>Bookings and buying handled</h3><ul><li>Reservations, availability, and dynamic pricing in Mews</li><li>LinkedIn outreach that builds the referral pipeline</li><li>Sourcing qualified sellers and negotiating prices</li></ul></div><aside><div><b>3</b><span>roles across villas, serviced stays, and product sourcing</span></div><div class="acts"><a class="btn gold small" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Book a call</a><a class="btn line small" href="#hospitality">See the work</a></div></aside></div>
+  </div>
+</section>
+
+<section class="studio gut" id="design">
+  <div class="in">
+    <div class="studio-head">
+      <div>
+        <h2>I design it too.</h2>
+        <p class="measure">Marketing collateral, logos and branding, and social media creative, made by me since 2020. These posts are from my work for Blissful Living.</p>
+      </div>
+      <a class="btn" href="#work">See all my projects</a>
+    </div>
+    <div class="studio-row">
+      <figure class="shot"><button type="button"><img src="img/ig-stay.jpg" alt="Stay well, work well promotional post"></button></figure>
+      <figure class="shot"><button type="button"><img src="img/ig-qa2.jpg" alt="Q&amp;A Sessions post about serviced accommodation"></button></figure>
+      <figure class="shot"><button type="button"><img src="img/ig-wakefield.jpg" alt="Wakefield property post with parking, four bedrooms, and two bathrooms"></button></figure>
+      <figure class="shot"><button type="button"><img src="img/ig-reliable.jpg" alt="Reliable serviced accommodation post"></button></figure>
+      <figure class="shot"><button type="button"><img src="img/ig-review.jpg" alt="Five-star guest review post"></button></figure>
+      <figure class="shot"><button type="button"><img src="img/ig-rooms.jpg" alt="Collage of furnished rooms with contact details"></button></figure>
+    </div>
+  </div>
+</section>
+
+<div class="core gut">
+  <div class="in">
+    <div class="ticker"><div class="track"><p>GoHighLevel, Follow Up Boss, Podio, Smarter Contact, Enzo Dialer, Smrtphone, Land Insights, LandVision, MLS, DocuSign, PandaDoc, Mews, REsimpli, PropStream, TherapyNotes, AdvancedMD, ClickUp, Canva, Photoshop, CapCut, Meta Business Suite, and ChatGPT</p></div></div>
+    <a href="#tools">View all 59 tools</a>
+  </div>
+</div>
+
+<section class="fixes gut" aria-labelledby="fixes-title">
+  <div class="in">
+    <div class="top">
+      <h2 id="fixes-title">Sound familiar?</h2>
+      <p>Whatever your industry, here is the work I can take off your plate, with results from roles I have held.</p>
+    </div>
+    <ul class="fix-list">
+      <li><a class="fix" href="#real-estate"><h3>Deals that stall before the finish</h3><p>I find the right contacts, run the outreach, and track deadlines and paperwork through to completion.</p><span class="proof"><b>150+</b><span>deals dispositioned at Lot of Land, Inc.</span></span></a></li>
+      <li><a class="fix" href="#sales"><h3>Leads going cold</h3><p>I work the phones and DMs, qualify each prospect, and schedule the consultation.</p><span class="proof"><b>200+</b><span>calls per day while achieving targets</span></span></a></li>
+      <li><a class="fix" href="#operations"><h3>Follow-ups slipping through</h3><p>I build GoHighLevel workflows and Follow Up Boss action plans so the next message goes out on time.</p><span class="proof"><b>14</b><span>action plans in Follow Up Boss</span></span></a></li>
+      <li><a class="fix" href="#marketing"><h3>A social page nobody sees</h3><p>I fix the page setup, design the posts, and publish the content.</p><span class="proof"><b>2.0K</b><span>followers on a client page, up from 134</span></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="case-studies" class="cases gut">
+  <div class="in">
+    <div class="top">
+      <h2>Selected case studies</h2>
+      <p>Six examples of my work, each set out as challenge, approach, and result. Sensitive client and deal details are withheld.</p>
+    </div>
+    <div class="chips casechips" role="group" aria-label="Filter case studies"><button class="chip" type="button" data-f="all" aria-pressed="true">All</button><button class="chip" type="button" data-f="re" aria-pressed="false">Real estate</button><button class="chip" type="button" data-f="hc" aria-pressed="false">Healthcare</button><button class="chip" type="button" data-f="sa" aria-pressed="false">Sales</button><button class="chip" type="button" data-f="sm" aria-pressed="false">Social media</button></div>
+
+    <article class="case" data-cat="sm">
+      <header>
+        <p class="label">Business process outsourcing</p>
+        <h3>Growing an inactive Facebook page from 134 to 2.0K followers</h3>
+        <p class="tools-used">Meta Business Suite · Canva</p>
+        <a href="#marketing">View the before and after</a>
+      </header>
+      <div class="case-body">
+        <div class="pa">
+          <div><h4>Challenge</h4><p>The client's page showed no reach or engagement, had no recent content to report, and did not have its professional dashboard turned on.</p></div>
+          <div><h4>Approach</h4><p>I activated the dashboard, updated the bio and profile picture, and kept the calls to action the client requested. I then published job posts and content posts.</p></div>
+          <div><h4>Result</h4><p>Reach rose 7,264% in the first 28-day report. A later report showed 9.9K reach, up 261%, and followers grew from 134 to 2.0K.</p></div>
+        </div>
+        <dl class="nums">
+          <div><dd>9.9K</dd><dt>reach in 28 days, up 261%</dt></div>
+          <div><dd>2.0K</dd><dt>followers, up from 134</dt></div>
+          <div><dd>383</dd><dt>content interactions in 28 days, up 295%</dt></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case" data-cat="hc">
+      <header>
+        <p class="label">Healthcare admin</p>
+        <h3>Keeping psychiatry and sleep medicine patients covered before every visit</h3>
+        <p class="tools-used">TherapyNotes · AdvancedMD · Availity · payer portals</p>
+        <a href="#healthcare-workflow">View the verification workflow</a>
+      </header>
+      <div class="case-body">
+        <div class="pa">
+          <div><h4>Challenge</h4><p>A psychiatry practice and a sleep medicine and TMJ practice needed each patient's benefits confirmed and authorizations approved before evaluations, medication management, home sleep tests, CPAP, and oral appliances. A missed check or an expired authorization can leave a visit uncovered.</p></div>
+          <div><h4>Approach</h4><p>I verified eligibility and benefits by calling insurers and checking payer portals, requested authorizations and tracked each one until it was approved, and logged every result in TherapyNotes or AdvancedMD. I also kept insurance details current and posted insurance and private-pay payments to patient accounts.</p></div>
+          <div><h4>Result</h4><p>Evaluations and medication management stayed covered, and insurance records stayed accurate for patients across three Washington offices, all handled under HIPAA.</p></div>
+        </div>
+        <dl class="nums">
+          <div><dd>3+</dd><dt>years of verification and authorization work</dt></div>
+          <div><dd>2</dd><dt>specialties: psychiatry, and sleep medicine and TMJ</dt></div>
+          <div><dd>3</dd><dt>Washington offices supported</dt></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case" data-cat="re">
+      <header>
+        <p class="label">U.S. land dispositions</p>
+        <h3>Finding end buyers for 150+ land deals across seven states</h3>
+        <p class="tools-used">Podio · Follow Up Boss · GoHighLevel · Land Insights · Direct Skip · Smarter Contact · MLS</p>
+        <a href="#real-estate">View listings and deal process</a>
+      </header>
+      <div class="case-body">
+        <div class="pa">
+          <div><h4>Challenge</h4><p>Each vacant lot or acreage under contract needed an end buyer before its closing date. Most deals were double closes, so each buyer required a separate contract.</p></div>
+          <div><h4>Approach</h4><p>I reviewed CRM notes and comps, built a property report, and called the buyers list. I then skip traced neighbors, area agents, and county landowners, ran outreach, listed the property, and continued follow-up in the CRM.</p></div>
+          <div><h4>Result</h4><p>I dispositioned 150+ deals at Lot of Land, Inc., with the most closings in NC, FL, and VA. I also handled 80+ deals at RE Solutions Group.</p></div>
+        </div>
+        <dl class="nums">
+          <div><dd>150+</dd><dt>deals dispositioned at Lot of Land, Inc.</dt></div>
+          <div><dd>80+</dd><dt>deals handled at RE Solutions Group</dt></div>
+          <div><dd>7</dd><dt>states: NC, FL, VA, GA, SC, WV, and MS</dt></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case" data-cat="re">
+      <header>
+        <p class="label">Transaction coordination</p>
+        <h3>Setting a double close to settle 35 days ahead of its deadline</h3>
+        <p class="tools-used">Google Workspace · DocuSign · PandaDoc</p>
+        <a href="#tc">View the opening escrow email</a>
+      </header>
+      <div class="case-body">
+        <div class="pa">
+          <div><h4>Challenge</h4><p>A double close puts two contracts on one property, each with its own price, deposit, and dates. Title needs all of it clearly laid out to open the file.</p></div>
+          <div><h4>Approach</h4><p>I sent title one opening email with the documents attached and each contract's dates, prices, deposits, and parties set out separately. I also requested wiring instructions, escrow instructions, and the file number.</p></div>
+          <div><h4>Result</h4><p>Title had both contracts in one place from the first email. The resale was signed 29 days after the purchase contract, with settlement set 35 days ahead of the closing deadline.</p></div>
+        </div>
+        <dl class="nums">
+          <div><dd>29</dd><dt>days from purchase contract to resale contract</dt></div>
+          <div><dd>35</dd><dt>days between scheduled settlement and the closing deadline</dt></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case" data-cat="sa">
+      <header>
+        <p class="label">Outbound sales</p>
+        <h3>Making 200+ calls a day across three lead generation campaigns</h3>
+        <p class="tools-used">Digital Outsourcing</p>
+        <a href="#cold-calling">View cold calling experience</a>
+      </header>
+      <div class="case-body">
+        <div class="pa">
+          <div><h4>Challenge</h4><p>Solicitation, jewelry, and solar campaigns each depended on a steady volume of outbound calls to produce new leads.</p></div>
+          <div><h4>Approach</h4><p>I worked the call lists daily, opened conversations with prospects, and generated leads for each campaign. I also handled sales and technical support.</p></div>
+          <div><h4>Result</h4><p>I sustained 200+ calls per day while achieving my targets.</p></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" data-cat="sa">
+      <header>
+        <p class="label">Coaching, gyms, and fitness</p>
+        <h3>Booking consultations through calls and DMs</h3>
+        <p class="tools-used">Peak Digital Systems</p>
+        <a href="#appointment-setting">View appointment setting experience</a>
+      </header>
+      <div class="case-body">
+        <div class="pa">
+          <div><h4>Challenge</h4><p>Coaching businesses, gyms, and fitness programs needed new leads contacted, qualified, and scheduled for a consultation.</p></div>
+          <div><h4>Approach</h4><p>I reached out by phone and direct message, qualified each lead, scheduled consultations, and kept CRM records up to date.</p></div>
+          <div><h4>Result</h4><p>Qualified leads moved from a first conversation to a scheduled consultation, with their records kept current for the team.</p></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="testimonials" class="praise gut">
+  <div class="in">
+    <div class="top">
+      <h2>What clients say</h2>
+      <p>Feedback from the people I have worked with. Clients are shown by initials for confidentiality.</p>
+    </div>
+    <div class="quotes">
+      <figure class="quote">
+        <blockquote>The best thing that happened to me this year was working with you, Cheramie. Your proactivity, consistency, problem-solving, and ability to stay on top of everything have truly helped this business grow. We're so happy we found you, and so lucky to work with you.</blockquote>
+        <figcaption><b>A.L.</b><span>Client · U.S. real estate</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>You're consistently on top when it comes to utilization. People take breaks and that's totally fine, but you're always consistently on top. You're just incredibly hard working and committed to the work. Your work ethic is 11 out of 10. I've never seen anything like it, so we're very, very lucky to have you.</blockquote>
+        <figcaption><b>A.A.</b><span>Client · Voice message</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>Hi Cheramie! Wow, what a beautiful message. We're so lucky to have you. You have great work ethics, you share all of our company's values, and I see how you put your 110% into your work. I love your can-do attitude and joyful personality as well!</blockquote>
+        <figcaption><b>M.S.</b><span>Client · Slack message</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<nav class="guide gut" id="experience" aria-label="Experience by industry">
+  <div class="in">
+    <div class="top">
+      <h2>Experience by industry</h2>
+    </div>
+    <ol>
+      <li><a href="#real-estate"><b>Real Estate and Land</b><span>Dispositions, transaction coordination, listings, and buyer outreach</span></a></li>
+      <li><a href="#healthcare"><b>Healthcare Admin</b><span>Insurance verification, authorizations, billing support, and scheduling</span></a></li>
+      <li><a href="#hospitality"><b>Hospitality and Stays</b><span>Reservations, availability, pricing, and serviced accommodation</span></a></li>
+      <li><a href="#sales"><b>Sales and Tech Support</b><span>Cold calling and appointment and DM setting for coaching, gyms, and fitness</span></a></li>
+      <li><a href="#ecommerce"><b>E-commerce and Sourcing</b><span>Seller sourcing, price negotiation, and purchasing</span></a></li>
+      <li><a href="#marketing"><b>Social Media and Design</b><span>Content, LinkedIn outreach, paid ads, and branding</span></a></li>
+      <li><a href="#projects"><b>Projects and AI</b><span>Property listing websites, three AI drama pages, and AI tools</span></a></li>
+      <li><a href="#operations"><b>Admin and Automation</b><span>CRM pipelines, follow-up sequences, inbox, and calendar</span></a></li>
+    </ol>
+  </div>
+</nav>
+
+<main>
+<section id="real-estate" class="ind gut">
+  <div class="in">
+    <h2 class="head">Real Estate and Land</h2>
+    <div class="lead">
+      <div class="lead-text">
+        <p class="lede">I manage vacant lot and acreage deals from listing to close, mostly as double closes. My deals span the U.S., with the most closings in NC, FL, and VA, plus GA, SC, WV, and MS.</p>
+        <p class="pick"><b>85%</b><span>of deals closed through lead generation and MLS</span></p>
+      </div>
+      <div class="roles">
+        <div><b>Real Estate VA and Disposition Manager</b><span>Lot of Land, Inc. · Full-time</span><p>Built and qualified buyer lists, presented and negotiated deals, moved contracts through closing with title, and built agent relationships that produced buyers. Requested and verified parcel records from county offices for due diligence.</p></div>
+        <div><b>Dispositions and Transactions Coordinator</b><span>MyDispoDesk · Project-based</span><p>Fielded buyer inquiries, negotiated offers, and kept files, deadlines, and title communication on schedule.</p></div>
+        <div><b>Dispositions Manager</b><span>RE Solutions Group · Project-based</span><p>Handled 80+ deals in Florida and North Carolina, marketing off-market properties, researching them, and creating listings.</p></div>
+        <div><b>Real Estate VA, CRM Automation and Outbound</b><span>PhylliHome Stays · Part-time</span><p>Ran SMS and dialer campaigns for New Jersey and Pennsylvania, ran comps for fix-and-flip seller leads, and built Follow Up Boss automations.</p></div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Listings</h3>
+      <div class="gallery">
+        <figure class="shot"><button type="button"><img src="img/land-starke.jpg" alt="Zillow listing for 50.64 acres in Starke, Florida"></button><figcaption><b>50.64 acres</b> · $455,000 · Starke, FL</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/land-liveoak.jpg" alt="Zillow listing for 30 acres in Live Oak, Florida"></button><figcaption><b>30 acres</b> · $168,324 · Live Oak, FL</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/land-manson.jpg" alt="Zillow listing for 25.88 acres in Manson, North Carolina"></button><figcaption><b>25.88 acres</b> · $143,000 · Manson, NC</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/land-portal.jpg" alt="Zillow listing for 20.95 acres in Portal, Georgia"></button><figcaption><b>20.95 acres</b> · $178,000 · Portal, GA</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/land-madison.jpg" alt="Zillow listing for 17.9 acres in Madison, Florida"></button><figcaption><b>17.9 acres</b> · $145,000 · Madison, FL</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/land-tabor.jpg" alt="Zillow listing for 10.2 acres in Tabor City, North Carolina"></button><figcaption><b>10.2 acres</b> · $137,200 · Tabor City, NC</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/land-trenton.jpg" alt="Zillow listing for 9.01 acres in Trenton, Florida"></button><figcaption><b>9.01 acres</b> · $127,500 · Trenton, FL</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/land-wilder.jpg" alt="Zillow listing for 8.28 acres in Wilder, Tennessee"></button><figcaption><b>8.28 acres</b> · $10,000 · Wilder, TN</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Deal process</h3>
+      <ol class="steps">
+        <li><h4>Review the file</h4><p>Review the CRM notes, reported comps, and market value in Podio or Follow Up Boss.</p><figure class="shot"><button type="button"><img src="img/crm-podio.jpg" alt="CRM contact list with personal details blurred"></button></figure></li>
+        <li><h4>Research and build the package</h4><p>Research the property and create a due diligence report with the property details.</p><figure class="shot"><button type="button"><img src="img/dd-report.jpg" alt="Due diligence report cover for Titan Roberts Road, Erwin, North Carolina"></button></figure></li>
+        <li><h4>Contact the buyers list</h4><p>Present the deal to known buyers first, by phone and text.</p><figure class="shot"><button type="button"><img src="img/buyers.jpg" alt="Buyers list with personal details blurred"></button></figure></li>
+        <li><h4>Skip trace new leads</h4><p>Pull neighbors, agents in the area, and landowners in the county.</p><figure class="shot"><button type="button"><img src="img/skiptrace.jpg" alt="Saved county and neighbor exports beside a U.S. map"></button></figure></li>
+        <li><h4>Run outreach</h4><p>Contact all leads gathered through neighbor and agent campaigns.</p><figure class="shot"><button type="button"><img src="img/campaigns.jpg" alt="SMS campaign list, blurred"></button></figure></li>
+        <li><h4>Follow up through to an offer</h4><p>Log interested parties in the CRM, list on the MLS and Facebook Marketplace, continue offline marketing, and stay in contact with the first leads.</p><figure class="shot"><button type="button"><img src="img/followup.jpg" alt="Follow-up conversation thread, blurred"></button></figure></li>
+      </ol>
+    </div>
+
+    <div class="sub" id="tc">
+      <h3>Transaction coordination</h3>
+      <p class="measure">I coordinate files from signed contract to closing, then make sure the paperwork is complete for broker compliance. I have handled double closes and assignment transactions, and I have working knowledge of novations.</p>
+
+      <div class="deal-types">
+        <div class="deal-type"><span class="tag">Handled</span><b>Double close</b><p>Two separate contracts on one property: one with the seller and one with the end buyer.</p></div>
+        <div class="deal-type"><span class="tag">Handled</span><b>Assignment</b><p>The buyer's rights in the purchase contract are assigned to an end buyer for an assignment fee.</p></div>
+        <div class="deal-type"><span class="tag soft">Working knowledge</span><b>Novation</b><p>A new agreement replaces the original contract, with the consent of the parties involved.</p></div>
+      </div>
+
+      <div class="tc-part">
+        <h4>From contract to closing</h4>
+        <ol class="steps">
+          <li><h4>Receive the signed contract</h4><p>Review the contract and note the parties, price, deposit, and key dates.</p></li>
+          <li><h4>Open escrow</h4><p>Send title the contract and deal details, then request wiring instructions and the file number.</p></li>
+          <li><h4>Track the deposit and deadlines</h4><p>Confirm the earnest money deposit and keep track of every contract deadline.</p></li>
+          <li><h4>Follow up with title</h4><p>Check progress with title and escrow, and pass along anything they need from the parties.</p></li>
+          <li><h4>Prepare and route documents</h4><p>Prepare the paperwork and route it for e-signature.</p></li>
+          <li><h4>Close the file</h4><p>Keep buyers, sellers, title, and the team updated through closing and funding.</p></li>
+        </ol>
+      </div>
+
+      <div class="tc-part">
+        <h4>Submission of documents for broker compliance</h4>
+        <p class="measure">I collect the documents each file needs, check that they are complete and signed, submit them to the broker, and follow up on anything missing.</p>
+        <ul class="doc-list">
+          <li>Listing agreement</li>
+          <li>Agency disclosure</li>
+          <li>Seller's property disclosure</li>
+          <li>Tax record</li>
+          <li>Purchase contract</li>
+          <li>Closing statement</li>
+        </ul>
+      </div>
+
+      <div class="tc-part">
+        <h4>Sample transaction tracker</h4>
+        <p class="measure">Select a property to open its file and checklist.</p>
+        <div class="tracker">
+          <div class="board" id="trk-board" aria-label="Sample transaction board"></div>
+          <div class="file-card" id="trk-file" aria-live="polite"></div>
+        </div>
+        <p class="tracker-note">This example shows how I organize a file, using properties from my listings. The statuses and checklist progress are for illustration and are not live deal records.</p>
+      </div>
+<script>
+(function () {
+  var contract = ['Signed contract received', 'Escrow opened with title', 'Earnest money deposit confirmed', 'Deadlines added to tracker', 'Title follow-up complete', 'Closing documents signed', 'Closed and funded'];
+  var docs = ['Listing agreement', 'Agency disclosure', "Seller's property disclosure", 'Tax record', 'Purchase contract', 'Closing statement'];
+  var lanes = ['Active', 'Pending', 'Closed'];
+  var files = [
+    { place: 'Starke, FL', size: '50.64 acres', price: '$455,000', lane: 'Active', type: 'Double close', c: 0, d: 2 },
+    { place: 'Manson, NC', size: '25.88 acres', price: '$143,000', lane: 'Active', type: 'Assignment', c: 0, d: 3 },
+    { place: 'Wilder, TN', size: '8.28 acres', price: '$10,000', lane: 'Active', type: 'Assignment', c: 0, d: 2 },
+    { place: 'Live Oak, FL', size: '30 acres', price: '$168,324', lane: 'Pending', type: 'Double close', c: 4, d: 4 },
+    { place: 'Tabor City, NC', size: '10.2 acres', price: '$137,200', lane: 'Pending', type: 'Assignment', c: 2, d: 3 },
+    { place: 'Portal, GA', size: '20.95 acres', price: '$178,000', lane: 'Closed', type: 'Double close', c: 7, d: 6 },
+    { place: 'Madison, FL', size: '17.9 acres', price: '$145,000', lane: 'Closed', type: 'Double close', c: 7, d: 6 },
+    { place: 'Trenton, FL', size: '9.01 acres', price: '$127,500', lane: 'Closed', type: 'Assignment', c: 7, d: 6 }
+  ];
+  var board = document.getElementById('trk-board'), panel = document.getElementById('trk-file'), active = 3;
+  function fill(n, total) { var a = []; for (var i = 0; i < total; i++) a.push(i < n); return a; }
+  files.forEach(function (f) { f.cs = fill(f.c, contract.length); f.ds = fill(f.d, docs.length); });
+  function done(a) { return a.filter(Boolean).length; }
+  function pct(a) { return Math.round(done(a) / a.length * 100); }
+  function drawBoard() {
+    board.innerHTML = lanes.map(function (l) {
+      var items = files.map(function (f, i) { return [f, i]; }).filter(function (p) { return p[0].lane === l; });
+      return '<div class="lane"><div class="lane-head">' + l + ' <span>' + items.length + '</span></div>' + items.map(function (p) {
+        var f = p[0], i = p[1];
+        return '<button type="button" class="tcard" data-i="' + i + '" aria-pressed="' + (i === active) + '"><b>' + f.place + '</b><span>' + f.size + ' · ' + f.price + '</span><span>' + f.type + '</span><span class="tally">' + (done(f.cs) + done(f.ds)) + ' of ' + (f.cs.length + f.ds.length) + ' complete</span></button>';
+      }).join('') + '</div>';
+    }).join('');
+  }
+  function list(title, key, labels, f) {
+    return '<div class="checks"><div class="checks-head">' + title + ' <span>' + pct(f[key]) + '%</span></div><div class="bar"><i style="width:' + pct(f[key]) + '%"></i></div>' + labels.map(function (t, i) {
+      return '<label><input type="checkbox" id="trk-' + key + '-' + i + '" data-key="' + key + '" data-i="' + i + '"' + (f[key][i] ? ' checked' : '') + '><span>' + t + '</span></label>';
+    }).join('') + '</div>';
+  }
+  function drawFile() {
+    var f = files[active];
+    panel.innerHTML = '<div class="file-head"><span class="tag">' + f.lane + '</span><b>' + f.place + '</b><span>' + f.size + ' · ' + f.price + ' · ' + f.type + '</span></div>' + list('Contract to closing', 'cs', contract, f) + list('Broker compliance documents', 'ds', docs, f);
+  }
+  board.addEventListener('click', function (e) {
+    var b = e.target.closest('.tcard');
+    if (!b) return;
+    active = +b.dataset.i; drawBoard(); drawFile();
+    var again = board.querySelector('.tcard[data-i="' + active + '"]'); if (again) again.focus();
+  });
+  panel.addEventListener('change', function (e) {
+    var t = e.target; if (!t.dataset.key) return;
+    files[active][t.dataset.key][+t.dataset.i] = t.checked;
+    var id = t.id; drawBoard(); drawFile();
+    var again = document.getElementById(id); if (again) again.focus();
+  });
+  drawBoard(); drawFile();
+})();
+</script>
+
+      <div class="tc-part">
+        <h4>From my actual work</h4>
+        <div class="gallery two">
+          <figure class="shot"><button type="button"><img src="img/deal-board.jpg" alt="Deal pipeline with Listed, Under Contract Buyer, Closed, and Funded columns, with addresses, prices, and contacts blurred"></button><figcaption>Deal pipeline. Addresses, prices, and contacts are blurred for confidentiality.</figcaption></figure>
+          <figure class="shot"><button type="button"><img src="img/tc.jpg" alt="Opening escrow email for a double close in Southport, North Carolina, with names, prices, and parcel number blurred"></button><figcaption>Opening escrow email for a double close. Names, prices, and parcel number are blurred.</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="healthcare" class="ind gut">
+  <div class="in">
+    <h2 class="head">Healthcare Admin</h2>
+    <div class="lead">
+      <div class="lead-text">
+        <p class="lede">I verify insurance benefits, request and track authorizations, and support billing for psychiatry and sleep medicine practices, so patients stay covered and records stay accurate.</p>
+        <div class="picks">
+          <p class="pick"><b>3+</b><span>years of insurance verification and authorization work</span></p>
+          <p class="pick"><b>HIPAA</b><span>certified</span></p>
+        </div>
+      </div>
+      <div class="roles">
+        <div><b>Insurance Verification Specialist and Admin Virtual Assistant</b><span>Rapid City Mental Health Professionals, LLC · Psychiatry</span><p>Verified eligibility and behavioral health benefits by phone and payer portals, requested and tracked authorizations, logged results in TherapyNotes, and posted insurance and private-pay payments.</p></div>
+        <div><b>Insurance Verification and Authorization Specialist</b><span>Center for TMJ &amp; Sleep Solutions NW · Sleep Medicine and TMJ</span><p>Verified medical benefits in AdvancedMD, requested authorizations for home sleep tests, CPAP, and oral appliances, and updated insurance details for patients across three Washington offices.</p></div>
+      </div>
+    </div>
+    <div class="split">
+      <div class="sub">
+        <h3>Insurance and authorizations</h3>
+        <ul>
+          <li>Eligibility and benefits verification by phone and payer portals</li>
+          <li>Authorization requests and approval tracking</li>
+          <li>Insurance details kept current in the patient record</li>
+          <li>Payment posting and reconciling payments to patient accounts</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>Scheduling and patient communication</h3>
+        <ul>
+          <li>Booking, confirming, and rescheduling appointments</li>
+          <li>Reminders and no-show follow-up</li>
+          <li>Inbound and outbound calls, SMS, and email</li>
+          <li>Confidential handling of patient information</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sub" id="healthcare-workflow">
+      <h3>Inside the workflow</h3>
+      <p class="measure">These illustrations show the two screens I work in most: an eligibility and benefits check, and an authorization tracker. They use made-up sample data, so they are not real patients or screenshots of any vendor's software.</p>
+      <div class="mock-grid">
+        <figure class="mock">
+          <div class="screen" role="img" aria-label="Illustration of an eligibility and benefits check showing active coverage, copay, deductible, coinsurance, and a prior authorization requirement">
+            <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i><span>Eligibility and benefits check</span></div>
+            <div class="screen-body">
+              <div class="pt"><div><b>Sample Patient A</b><br><span>Member ID SAMPLE-0001 · DOB 01/01/1980</span></div><span class="state">Active coverage</span></div>
+              <dl class="benefits">
+                <div><dt>Plan</dt><dd>Sample PPO</dd></div>
+                <div><dt>Coverage dates</dt><dd>01/01 – 12/31</dd></div>
+                <div><dt>Office visit copay</dt><dd>$30</dd></div>
+                <div><dt>Deductible remaining</dt><dd>$450 of $1,500</dd></div>
+                <div><dt>Coinsurance</dt><dd>20%</dd></div>
+                <div><dt>Prior authorization</dt><dd><span class="state alert">Required</span></dd></div>
+              </dl>
+              <p class="note-line">Result logged in the patient record, with an authorization request started.</p>
+            </div>
+          </div>
+          <figcaption><b>Step 1.</b> I check coverage before the visit by portal or by phone, note the copay, deductible, and coinsurance, and flag any service that needs an authorization.</figcaption>
+        </figure>
+        <figure class="mock">
+          <div class="screen" role="img" aria-label="Illustration of an authorization tracker listing sample requests for a psychiatric evaluation, a home sleep test, CPAP, and an oral appliance with their statuses">
+            <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i><span>Authorization tracker</span></div>
+            <div class="screen-body">
+              <div class="screen-table">
+                <table>
+                  <thead><tr><th scope="col">Patient</th><th scope="col">Service</th><th scope="col">Requested</th><th scope="col">Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Sample A</td><td>Psychiatric evaluation</td><td>03/02</td><td><span class="state">Approved</span></td></tr>
+                    <tr><td>Sample B</td><td>Home sleep test</td><td>03/04</td><td><span class="state wait">Pending</span></td></tr>
+                    <tr><td>Sample C</td><td>CPAP</td><td>03/05</td><td><span class="state wait">Submitted</span></td></tr>
+                    <tr><td>Sample D</td><td>Oral appliance</td><td>03/06</td><td><span class="state alert">Follow up</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="note-line">Each request is followed up with the payer until it is approved, then the approval is saved to the patient's insurance policy.</p>
+            </div>
+          </div>
+          <figcaption><b>Step 2.</b> I request each authorization, track its status, and follow up until it is approved, so the visit is covered before it happens.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <p class="tools-used">Systems: TherapyNotes, AdvancedMD, Availity, Carelon, UHC, UMR, Medicare portal, and Cigna. No patient information is shown on this site.</p>
+  </div>
+</section>
+
+<section id="hospitality" class="ind gut">
+  <div class="in">
+    <h2 class="head">Hospitality and Stays</h2>
+    <div class="lead">
+      <div class="lead-text">
+        <p class="lede">I have managed reservations and pricing for villas and promoted serviced accommodation across the UK.</p>
+      </div>
+      <div class="roles">
+        <div><b>Virtual Booking Administrator</b><span>Mirror Villas · Part-time</span><p>Managed reservations, availability, and dynamic pricing in Mews.</p></div>
+        <div><b>Social Media Manager, SMM and LinkedIn Outreach</b><span>Blissful Living by Mel · Part-time</span><p>Handled social media content and ran LinkedIn connection, message, and follow-up campaigns that built the client and referral pipeline.</p></div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Mirror Villas: booking administration</h3>
+      <p class="measure">Mirror Villas has four luxury forest villas 90 minutes from Washington, D.C., with hot tubs and saunas. I handled their reservations, availability, and dynamic pricing in Mews.</p>
+      <div class="gallery one">
+        <figure class="shot natural"><button type="button"><img src="img/mirror-grid.jpg" alt="Mirror Villas Instagram grid showing glass villas in the forest, hot tubs, and saunas"></button><figcaption>The Mirror Villas properties, from their Instagram</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Blissful Living: social media</h3>
+      <p class="measure">Blissful Living provides fully furnished UK homes for contractors, businesses, and relocations. These samples show the Facebook and Instagram content I handled, including promotions, guest reviews, and Q&amp;A posts.</p>
+      <div class="gallery uniform">
+        <figure class="shot fit"><button type="button"><img src="img/blissful-cover.jpg" alt="Blissful Living Facebook cover reading Where Comfort Meets Affordability"></button><figcaption>Facebook cover</figcaption></figure>
+        <figure class="shot fit"><button type="button"><img src="img/blissful-rooms.jpg" alt="Collage of a Blissful Living property in blue decor"></button><figcaption>Property post</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/ig-stay.jpg" alt="Stay well, work well promotional post"></button><figcaption>Promotion</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/ig-reliable.jpg" alt="Reliable serviced accommodation post"></button><figcaption>Service post</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/ig-rooms.jpg" alt="Collage of furnished rooms with contact details"></button><figcaption>Property collage</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/ig-review.jpg" alt="Five-star guest review post"></button><figcaption>Guest review</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/ig-qa2.jpg" alt="Q&amp;A Sessions post asking whether serviced accommodation is cheaper than multiple hotel rooms"></button><figcaption>Q&amp;A session</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/ig-wakefield.jpg" alt="Wakefield property post with parking, four bedrooms, and two bathrooms"></button><figcaption>Property feature</figcaption></figure>
+      </div>
+      <div class="vids">
+        <figure><video src="video/chesterfield.mp4" poster="img/poster-chesterfield.jpg" controls playsinline preload="metadata" aria-label="Reel touring The Chesterfield Homes"></video><figcaption><b>Reel.</b> A tour of The Chesterfield Homes</figcaption></figure>
+        <figure><video src="video/superhost.mp4" poster="img/poster-superhost.jpg" controls playsinline preload="metadata" aria-label="Airbnb Superhost thank-you video with guest reviews"></video><figcaption><b>Video.</b> Airbnb Superhost thank-you with guest reviews</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sales" class="ind gut">
+  <div class="in">
+    <h2 class="head">Sales and Tech Support</h2>
+    <div class="lead">
+      <div class="lead-text">
+        <p class="lede">My outbound experience covers cold calling for new leads and setting appointments by phone and DM for coaching businesses, gyms, and fitness programs.</p>
+        <p class="pick"><b>200+</b><span>calls per day while achieving targets</span></p>
+      </div>
+      <div class="roles">
+        <div><b>Appointment Setter, DM Setter, and Admin Support</b><span>Peak Digital Systems · Full-time</span><p>Set appointments for coaching businesses, gyms, and fitness programs through outbound calls and DMs, and kept CRM records current.</p></div>
+        <div><b>Cold Caller, Sales and Technical Support</b><span>Digital Outsourcing · Full-time</span><p>Generated outbound leads across solicitation, jewelry, and solar campaigns.</p></div>
+      </div>
+    </div>
+    <div class="sub" id="cold-calling">
+      <h3>Cold calling</h3>
+      <div class="split">
+        <ul>
+          <li>Made 200+ outbound calls per day while achieving targets.</li>
+          <li>Generated leads across solicitation, jewelry, and solar campaigns.</li>
+          <li>Worked from dialers and kept call outcomes organized.</li>
+          <li>Handled sales and technical support conversations.</li>
+        </ul>
+        <div class="gallery two">
+          <figure class="shot"><button type="button"><img src="img/dialer.jpg" alt="Enzo Dialer calling screen"></button><figcaption>Enzo Dialer workspace</figcaption></figure>
+          <figure class="shot"><button type="button"><img src="img/dialer2.jpg" alt="Dialer admin dashboard"></button><figcaption>Dialer dashboard</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub" id="appointment-setting">
+      <h3>Appointment and DM setting</h3>
+      <div class="split">
+        <ul>
+          <li>Reached out to leads for coaching businesses, gyms, and fitness programs.</li>
+          <li>Started and followed up on conversations by phone and DM.</li>
+          <li>Qualified leads and scheduled consultations.</li>
+          <li>Kept CRM records current and provided admin support.</li>
+        </ul>
+        <div class="gallery two">
+          <figure class="shot"><button type="button"><img src="img/pipeline.jpg" alt="Sales pipeline board, blurred"></button><figcaption>Sales pipeline, details redacted</figcaption></figure>
+          <figure class="shot"><button type="button"><img src="img/inbox.jpg" alt="Lead conversations list, blurred"></button><figcaption>Lead conversations, details redacted</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ecommerce" class="ind gut">
+  <div class="in">
+    <h2 class="head">E-commerce and Sourcing</h2>
+    <div class="lead">
+      <div class="lead-text">
+        <p class="lede">I source products at the right price by identifying qualified sellers and negotiating with them directly.</p>
+      </div>
+      <div class="roles">
+        <div><b>Virtual Assistant, Product Sourcing</b><span>Tampa Diabetic Exchange · Full-time</span><p>Sourced qualified sellers of diabetic supplies, negotiated pricing, and finalized purchases.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="marketing" class="ind gut">
+  <div class="in">
+    <h2 class="head">Social Media and Design</h2>
+    <div class="lead">
+      <div class="lead-text">
+        <p class="lede">I have worked as a designer since 2020 and managed brands on social media, covering content, scheduling, engagement, analytics, and paid ads.</p>
+        <div class="picks">
+          <p class="pick"><b>7,264%</b><span>Facebook reach increase in 28 days</span></p>
+          <p class="pick"><b>9.9K</b><span>reach in a 28-day period, up 261%</span></p>
+        </div>
+      </div>
+      <div class="roles">
+        <div><b>Graphic Designer, Freelance</b><span>Project-based</span><p>Marketing collateral, logo and branding design, and social media creative.</p></div>
+        <div><b>Social Media Designer and Content Manager</b><span>Cecille's Grill House</span><p>Design and post the page's graphics and reels, including promotions, engagement posts, and holiday posts.</p></div>
+        <div><b>Creator, AI Drama Pages</b><span>Own projects</span><p>Create and run three Facebook pages of AI-made Tagalog drama series (FictionFrame, CineStory AI, and Unfiltered Stories), handling the writing, visuals, editing, branding, and posting.</p></div>
+        <div><b>Social Media Manager</b><span>Virtuflex Assistance Services · Part-time</span><p>Content creation, scheduling, engagement, and analytics.</p></div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Before and after</h3>
+      <div class="gallery two">
+        <figure class="shot full"><button type="button"><img src="img/sm-profile.jpg" alt="A client's Facebook page before and after the profile update, with the name covered"></button><figcaption><b>Profile.</b> I updated the bio and profile picture and kept the calls to action the client requested.</figcaption></figure>
+        <figure class="shot full"><button type="button"><img src="img/sm-insights.jpg" alt="Facebook dashboard before activation and Insights after, showing reach up 7,264%"></button><figcaption><b>Dashboard.</b> The client had not enabled the professional dashboard, so I activated it. Facebook reach increased 7,264% over the last 28 days.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub" id="cecilles">
+      <h3>Cecille's: designs and posting</h3>
+      <p class="measure">I design the graphics, edit the reels, and post the content for Cecille's Grill House, a lechon manok and liempo restaurant in Surigao City.</p>
+      <p class="measure">From November 1 to December 16, the page reached 14,103 views from 3,786 viewers, all organic with no paid ads.</p>
+      <div class="phones">
+        <figure class="phone">
+          <div class="phone-body"><div class="phone-screen" role="img" aria-label="14,103 views, 1,900 three-second views, and 6 hours 56 minutes of watch time from November 1 to December 16">
+            <div><h4>Views</h4><p class="sub-l">Nov 1 – Dec 16</p></div>
+            <div class="ph-tile big"><b>14,103</b><span>Views</span></div>
+            <div class="ph-tile"><b>1.9K</b><span>3-second views</span></div>
+            <div class="ph-tile"><b>6h 56m</b><span>Watch time</span></div>
+          </div></div>
+          <figcaption><b>14,103 views</b> · Nov 1 to Dec 16</figcaption>
+        </figure>
+        <figure class="phone">
+          <div class="phone-body"><div class="phone-screen" role="img" aria-label="3,786 viewers, 749 content interactions, and 100% organic views with no ads">
+            <div><h4>Audience</h4><p class="sub-l">Nov 1 – Dec 16</p></div>
+            <div class="ph-tile big"><b>3,786</b><span>Viewers</span></div>
+            <div class="ph-tile"><b>749</b><span>Content interactions</span></div>
+            <div class="ph-tile"><b>100%</b><span>Organic, 0 from ads</span></div>
+          </div></div>
+          <figcaption><b>3,786 viewers</b> · no paid ads</figcaption>
+        </figure>
+        <figure class="phone">
+          <div class="phone-body"><div class="phone-screen" role="img" aria-label="Top content by views: Open every day post 5,000, PSA reel 2,400, Crispy sa gawas 1,100, Holiday post 669, Fill in the blank 428">
+            <div><h4>Top content</h4><p class="sub-l">By views</p></div>
+            <div class="bars">
+              <div><p><span>Open every day</span><b>5.0K</b></p><s><i style="width: 100%"></i></s></div>
+              <div><p><span>PSA reel</span><b>2.4K</b></p><s><i style="width: 48%"></i></s></div>
+              <div><p><span>Crispy sa gawas</span><b>1.1K</b></p><s><i style="width: 22%"></i></s></div>
+              <div><p><span>Holiday post</span><b>669</b></p><s><i style="width: 13.4%"></i></s></div>
+              <div><p><span>Fill in the blank</span><b>428</b></p><s><i style="width: 8.6%"></i></s></div>
+            </div>
+          </div></div>
+          <figcaption><b>5.0K views</b> · on the top post</figcaption>
+        </figure>
+      </div>
+      <p class="sub-label">Designs</p>
+      <p class="sound-hint">Each video was designed and edited by me with its original music. Tap the speaker to hear it.</p>
+      <div class="dtiles">
+        <figure class="dtile"><div class="frame"><video class="loop" src="video/cec-crispy.mp4" poster="img/cec-crispy.jpg" muted loop playsinline preload="metadata" aria-label="Crispy sa gawas, juicy sa sulod design for Cecille's Grill House"></video></div><figcaption><b>Brand promise</b> · 1.1K views</figcaption></figure>
+        <figure class="dtile"><div class="frame"><video class="loop" src="video/cec-team.mp4" poster="img/cec-team.jpg" muted loop playsinline preload="metadata" aria-label="Team asa ka? engagement post asking Team Lechon Manok or Team Liempo"></video></div><figcaption><b>Engagement post</b> · 328 views</figcaption></figure>
+        <figure class="dtile"><div class="frame"><video class="loop" src="video/cec-libre.mp4" poster="img/cec-libre.jpg" muted loop playsinline preload="metadata" aria-label="Tag-a ang imong higala promo post with grilled lechon manok"></video></div><figcaption><b>Tag-a-friend promo</b> · 247 views</figcaption></figure>
+        <figure class="dtile"><div class="frame"><video class="loop" src="video/cec-hear.mp4" poster="img/cec-hear.jpg" muted loop playsinline preload="metadata" aria-label="Can you hear it? lunch promo with close-up grilled chicken"></video></div><figcaption><b>Lunch promo</b></figcaption></figure>
+      </div>
+      <p class="sub-label">Reels</p>
+      <div class="dtiles reels">
+        <figure class="dtile"><div class="frame"><video class="loop" src="video/cec-reel-grill.mp4" poster="img/cec-reel-grill.jpg" muted loop playsinline preload="metadata" aria-label="Reel of lechon manok and liempo on the grill"></video></div><figcaption><b>Opening hours reel</b> · 2.4K views</figcaption></figure>
+        <figure class="dtile"><div class="frame"><video class="loop" src="video/cec-reel-manok.mp4" poster="img/cec-reel-manok.jpg" muted loop playsinline preload="metadata" aria-label="Close-up reel of lechon manok turning on the rotisserie"></video></div><figcaption><b>Lechon manok reel</b> · 394 views</figcaption></figure>
+        <figure class="dtile"><div class="frame"><video class="loop" src="video/cec-reel-delicious.mp4" poster="img/cec-reel-delicious.jpg" muted loop playsinline preload="metadata" aria-label="Delicious reel of liempo on the grill"></video></div><figcaption><b>Payday reel</b></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Design samples</h3>
+      <div class="gallery three">
+        <figure class="shot full"><button type="button"><img src="img/sm-post1.jpg" alt="We are hiring ESL teachers job post"></button><figcaption>Job post: ESL teachers</figcaption></figure>
+        <figure class="shot full"><button type="button"><img src="img/sm-post2.jpg" alt="Content post titled How Our Virtual Assistants Turn Cold Calls Into Leads"></button><figcaption>Content post: cold calling</figcaption></figure>
+        <figure class="shot full"><button type="button"><img src="img/sm-post3.jpg" alt="We are hiring cold callers job post"></button><figcaption>Job post: cold callers</figcaption></figure>
+      </div>
+      <div class="gallery one narrow">
+        <figure class="shot natural"><button type="button"><img src="img/blissful-features.jpg" alt="Blissful Living features of our home graphic"></button><figcaption>Property feature graphic for Blissful Living</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Page growth</h3>
+      <div class="gallery three narrow">
+        <figure class="shot full"><button type="button"><img src="img/sm-growth1.jpg" alt="Facebook Insights showing reach of 2.8K, up 59.7%"></button><figcaption><b>2.8K reach</b> · up 59.7% in 28 days</figcaption></figure>
+        <figure class="shot full"><button type="button"><img src="img/sm-growth2.jpg" alt="Facebook Insights showing reach of 6.7K, up 248%"></button><figcaption><b>6.7K reach</b> · up 248% in 28 days</figcaption></figure>
+        <figure class="shot full"><button type="button"><img src="img/sm-growth3.jpg" alt="Facebook Insights showing reach of 9.9K, up 261%"></button><figcaption><b>9.9K reach</b> · up 261% in 28 days</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="ind gut">
+  <div class="in">
+    <h2 class="head">Projects and AI</h2>
+    <p class="lede">Work I have built on my own, and the AI tools I use every day to work faster. <a href="#work">See all my projects</a></p>
+    <div class="deal-types">
+      <div class="deal-type"><span class="tag">Project</span><b>Property listing websites</b><p>Built two websites that present available properties with their due diligence reports.</p></div>
+      <div class="deal-type"><span class="tag">Project</span><b>AI drama pages</b><p>I create and run three Facebook pages of AI-made Tagalog drama series, with 8.9M views and 106.5K followers combined in 30 days. <a href="#ai-pages">See the pages</a></p></div>
+      <div class="deal-type"><span class="tag soft">Daily tools</span><b>ChatGPT, Claude, and Gemini</b><p>I use AI for drafting, research, and routine tasks, so the work gets done faster without losing accuracy.</p></div>
+    </div>
+    <div class="aipages" id="ai-pages">
+      <h3>AI drama pages</h3>
+      <p class="measure">I create and run three Facebook pages of AI-made Tagalog drama series. I handle the story writing, AI visuals, video editing, branding, and posting for all three.</p>
+      <div class="ai-total">
+        <dl>
+          <div><dt>Views across 3 pages</dt><dd>8.9M</dd></div>
+          <div><dt>Viewers reached</dt><dd>4.0M</dd></div>
+          <div><dt>Content interactions</dt><dd>220.8K</dd></div>
+          <div><dt>Followers combined</dt><dd>106.5K</dd></div>
+        </dl>
+        <p>Nov 28 to Dec 27 · 100% organic, no paid ads</p>
+      </div>
+      <div class="ai-grid">
+      <article class="aicard"><img src="img/ai-fictionframe.jpg" alt="FictionFrame page cover banner" loading="lazy"><div class="body"><h4>FictionFrame</h4><p class="tagline">Cinematic drama reels</p><dl><div><dt>Followers</dt><dd>47K</dd></div><div><dt>Views</dt><dd>4.7M</dd></div><div><dt>Viewers</dt><dd>2.35M</dd></div><div><dt>Interactions</dt><dd>130.9K</dd></div><div><dt>Watch time</dt><dd>670d 15h</dd></div><div><dt>Paid ads</dt><dd>0</dd></div></dl><p class="top-post">Top reel: <b>1.9M views</b></p></div></article>
+      <article class="aicard"><img src="img/ai-cinestory.jpg" alt="CineStory AI page cover banner" loading="lazy"><div class="body"><h4>CineStory AI</h4><p class="tagline">Tagalog dramas, mystery thrillers, and romance</p><dl><div><dt>Followers</dt><dd>53K</dd></div><div><dt>Views</dt><dd>3.5M</dd></div><div><dt>Viewers</dt><dd>1.33M</dd></div><div><dt>Interactions</dt><dd>78.3K</dd></div><div><dt>Watch time</dt><dd>327d 9h</dd></div><div><dt>Paid ads</dt><dd>0</dd></div></dl><p class="top-post">Top reel: <b>2.2M views</b></p></div></article>
+      <article class="aicard"><img src="img/ai-unfiltered.jpg" alt="Unfiltered Stories page cover banner" loading="lazy"><div class="body"><h4>Unfiltered Stories</h4><p class="tagline">Drama, romance, and twists</p><dl><div><dt>Followers</dt><dd>6.5K</dd></div><div><dt>Views</dt><dd>747.5K</dd></div><div><dt>Viewers</dt><dd>350.4K</dd></div><div><dt>Interactions</dt><dd>11.6K</dd></div><div><dt>Watch time</dt><dd>78d 9h</dd></div><div><dt>Paid ads</dt><dd>0</dd></div></dl><p class="top-post">Top reel: <b>320.3K views</b></p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="operations" class="ind gut">
+  <div class="in">
+    <h2 class="head">Admin and Automation</h2>
+    <p class="lede">This work runs through every role I have held. I build the pipelines, keep the data clean, and make sure follow-ups happen on time.</p>
+    <div class="split">
+      <div class="sub">
+        <h3>CRM and automation</h3>
+        <ul>
+          <li>GoHighLevel workflows, pipelines, funnels, and snapshots</li>
+          <li>Follow Up Boss automations and action plans</li>
+          <li>SMS drip campaigns in Smarter Contact</li>
+          <li>Tagging, data hygiene, and pipeline reporting</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>Admin and client support</h3>
+        <ul>
+          <li>Calendar and inbox management</li>
+          <li>Appointment setting and data entry</li>
+          <li>Document preparation and reporting</li>
+          <li>Client and customer communication</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sub" id="automations">
+      <h3>Automation samples</h3>
+      <div class="gallery two contain">
+        <figure class="shot"><button type="button"><img src="img/auto-ghl.jpg" alt="GoHighLevel Property Follow-Up Sequence workflow with a contact tag trigger, SMS messages, wait steps, and reply and timeout branches"></button><figcaption><b>GoHighLevel workflow.</b> A contact tag starts an SMS about the property. After 24 hours, the sequence branches on a reply or timeout, then continues to follow-up messages.</figcaption></figure>
+        <figure class="shot"><button type="button"><img src="img/auto-fub.jpg" alt="Follow Up Boss list of 14 action plans for buyer, seller, web inquiry, and portal leads"></button><figcaption><b>Follow Up Boss action plans.</b> Fourteen plans covering buyer nurture, seller drips, stale leads, web inquiries, and portal leads.</figcaption></figure>
+      </div>
+    </div>
+    <a class="btn line" href="#tools">View all 59 tools</a>
+  </div>
+</section>
+</main>
+
+</div>
+
+<section id="tools" class="toolpage gut" hidden>
+  <div class="in">
+    <div class="toolhead">
+      <h1>Tools and systems</h1>
+      <p class="lede">The 59 systems I have used across real estate, healthcare, hospitality, sales, marketing, and admin.</p>
+      <div class="toolsearch"><input type="search" id="tq" placeholder="Search tools, e.g. Canva or portal" aria-label="Search tools" autocomplete="off"><span class="tcount" id="tcount" aria-live="polite">Showing all 59 tools</span></div>
+      <p class="tnone" id="tnone" hidden>No tools match that search.</p>
+    </div>
+
+    <div class="toolgroup">
+      <h2>CRM and outreach</h2>
+      <ul class="toollist">
+        <li><b>GoHighLevel</b><span>Workflows, pipelines, funnels, and snapshots</span></li>
+        <li><b>Follow Up Boss</b><span>Automations, action plans, and follow-up sequences</span></li>
+        <li><b>Podio</b><span>Deal tracking</span></li>
+        <li><b>REsimpli</b><span>Real estate CRM</span></li>
+        <li><b>Smarter Contact</b><span>SMS drip campaigns</span></li>
+        <li><b>Enzo Dialer</b><span>Outbound calling</span></li>
+        <li><b>Smrtphone</b><span>Outbound calling and outreach</span></li>
+        <li><b>ReadyMode</b><span>Outbound calling</span></li>
+        <li><b>ClickSend</b><span>Text outreach</span></li>
+        <li><b>Google Voice</b><span>Calls and texts</span></li>
+      </ul>
+    </div>
+
+    <div class="toolgroup">
+      <h2>EMR, billing, and payer portals</h2>
+      <ul class="toollist">
+        <li><b>TherapyNotes</b><span>Insurance details, verification, and authorization records</span></li>
+        <li><b>AdvancedMD</b><span>Benefits verification and insurance updates</span></li>
+        <li><b>Availity</b><span>Eligibility and benefits checks</span></li>
+        <li><b>Carelon</b><span>Payer portal</span></li>
+        <li><b>UHC</b><span>Payer portal</span></li>
+        <li><b>UMR</b><span>Payer portal</span></li>
+        <li><b>Medicare portal</b><span>Eligibility and benefits checks</span></li>
+        <li><b>Cigna</b><span>Payer portal</span></li>
+      </ul>
+    </div>
+
+    <div class="toolgroup">
+      <h2>Real estate and data</h2>
+      <ul class="toollist">
+        <li><b>MLS</b><span>Listing select properties with agents</span></li>
+        <li><b>Land Insights</b><span>Property research</span></li>
+        <li><b>LandVision</b><span>Land and parcel research</span></li>
+        <li><b>LandID</b><span>Land and parcel research</span></li>
+        <li><b>Direct Skip</b><span>Skip tracing neighbors, agents, and landowners</span></li>
+        <li><b>PropStream</b><span>Property data and lead lists</span></li>
+        <li><b>Zillow</b><span>Property research</span></li>
+        <li><b>Redfin</b><span>Property research</span></li>
+        <li><b>Beycome</b><span>Property listings</span></li>
+        <li><b>Land.com</b><span>Land listings</span></li>
+        <li><b>Flatfee</b><span>Flat-fee listings</span></li>
+        <li><b>Brokerless</b><span>Property listings</span></li>
+        <li><b>Craigslist</b><span>Property marketing</span></li>
+        <li><b>Facebook Marketplace</b><span>Property marketing</span></li>
+      </ul>
+    </div>
+
+    <div class="toolgroup">
+      <h2>Project management</h2>
+      <ul class="toollist">
+        <li><b>Asana</b><span>Tasks and projects</span></li>
+        <li><b>ClickUp</b><span>Tasks and projects</span></li>
+        <li><b>Trello</b><span>Boards and task tracking</span></li>
+        <li><b>Notion</b><span>Notes, docs, and tasks</span></li>
+        <li><b>monday.com</b><span>Tasks and projects</span></li>
+      </ul>
+    </div>
+
+    <div class="toolgroup">
+      <h2>Documents and collaboration</h2>
+      <ul class="toollist">
+        <li><b>DocuSign</b><span>E-signature routing</span></li>
+        <li><b>Dotloop</b><span>Transaction documents and e-signature</span></li>
+        <li><b>PandaDoc</b><span>Documents and e-signature</span></li>
+        <li><b>Jotform</b><span>Online forms</span></li>
+        <li><b>Google Workspace</b><span>Documents, spreadsheets, and email</span></li>
+        <li><b>Microsoft Office</b><span>Documents and spreadsheets</span></li>
+        <li><b>Slack</b><span>Team communication</span></li>
+        <li><b>Zoom</b><span>Video meetings</span></li>
+        <li><b>Microsoft Teams</b><span>Video meetings and chat</span></li>
+        <li><b>WhatsApp</b><span>Team and client communication</span></li>
+        <li><b>Telegram</b><span>Team and client communication</span></li>
+      </ul>
+    </div>
+
+    <div class="toolgroup">
+      <h2>Booking</h2>
+      <ul class="toollist">
+        <li><b>Mews</b><span>Reservations, availability, and dynamic pricing</span></li>
+        <li><b>Airbnb</b><span>Booking platform</span></li>
+        <li><b>Booking.com</b><span>Booking platform</span></li>
+      </ul>
+    </div>
+
+    <div class="toolgroup">
+      <h2>Design and media</h2>
+      <ul class="toollist">
+        <li><b>Canva</b><span>Marketing collateral and social media creative</span></li>
+        <li><b>Adobe Photoshop</b><span>Graphic design and branding</span></li>
+        <li><b>Adobe Illustrator</b><span>Graphic design</span></li>
+        <li><b>CapCut</b><span>Video editing</span></li>
+        <li><b>Meta Business Suite</b><span>Social media management</span></li>
+      </ul>
+    </div>
+
+    <div class="toolgroup">
+      <h2>AI tools</h2>
+      <ul class="toollist">
+        <li><b>ChatGPT</b><span>Drafting, research, and routine tasks</span></li>
+        <li><b>Claude</b><span>Drafting, research, and routine tasks</span></li>
+        <li><b>Gemini</b><span>Drafting, research, and routine tasks</span></li>
+      </ul>
+    </div>
+
+    <a class="btn line" href="#about">Back to portfolio</a>
+  </div>
+</section>
+
+<section id="work" class="workpage gut" hidden>
+  <div class="in">
+    <div class="workhead">
+      <h1>Projects</h1>
+      <p class="lede">The work I have made, grouped by type: graphics, videos, a newsletter, websites, and AI content. Tap any graphic to see it bigger.</p>
+      <div class="chips workchips" role="group" aria-label="Filter projects"><button class="chip" type="button" data-w="all" aria-pressed="true">All</button><button class="chip" type="button" data-w="graphics" aria-pressed="false">Graphics</button><button class="chip" type="button" data-w="videos" aria-pressed="false">Videos</button><button class="chip" type="button" data-w="newsletter" aria-pressed="false">Newsletter</button><button class="chip" type="button" data-w="other" aria-pressed="false">Websites and AI</button></div>
+    </div>
+
+    <div class="wgroup" data-wcat="graphics" id="work-graphics">
+      <header><h2>Graphics</h2><p>Social media posts, promos, and page branding I designed.</p></header>
+      <p class="wsub">Cecille's Grill House</p>
+      <div class="wgrid"><figure class="shot"><button type="button"><img src="img/g-barkada.jpg" alt="Kinsa ka sa barkada? engagement post with four liempo personalities" loading="lazy"></button><figcaption><b>Kinsa ka sa barkada?</b> · engagement</figcaption></figure><figure class="shot"><button type="button"><img src="img/g-plano.jpg" alt="Plano sa Biyernes versus reality post with grilled barbecue" loading="lazy"></button><figcaption><b>Plano vs. reality</b> · Friday post</figcaption></figure><figure class="shot"><button type="button"><img src="img/g-pasko.jpg" alt="15 ka adlaw na lang, Pasko na! Noche Buena order post with lechon manok" loading="lazy"></button><figcaption><b>Pasko countdown</b> · holiday orders</figcaption></figure><figure class="shot"><button type="button"><img src="img/g-fillblank.jpg" alt="Fill in the blank liempo engagement post" loading="lazy"></button><figcaption><b>Fill in the blank</b> · 428 views</figcaption></figure><figure class="shot"><button type="button"><img src="img/g-domingo.jpg" alt="Maayong Domingo Sunday post with Psalm 34:8" loading="lazy"></button><figcaption><b>Maayong Domingo</b> · Sunday post</figcaption></figure><figure class="shot"><button type="button"><img src="img/g-party.jpg" alt="Christmas party orders post: Party planning? We've got the handaan." loading="lazy"></button><figcaption><b>Christmas party orders</b> · promo</figcaption></figure><figure class="shot"><button type="button"><img src="img/g-december.jpg" alt="Hello, December! post with lechon manok and liempo spread" loading="lazy"></button><figcaption><b>Hello, December!</b> · season opener</figcaption></figure></div>
+      <p class="wsub">Virtuflex and Blissful Living</p>
+      <div class="wgrid"><figure class="shot"><button type="button"><img src="img/sm-post1.jpg" alt="Virtuflex we are hiring ESL teachers post" loading="lazy"></button><figcaption><b>Hiring post</b> · Virtuflex</figcaption></figure><figure class="shot"><button type="button"><img src="img/sm-post2.jpg" alt="How our virtual assistants turn cold calls into leads infographic" loading="lazy"></button><figcaption><b>Infographic</b> · Virtuflex</figcaption></figure><figure class="shot"><button type="button"><img src="img/sm-post3.jpg" alt="Virtuflex we are hiring cold caller post" loading="lazy"></button><figcaption><b>Hiring post</b> · Virtuflex</figcaption></figure><figure class="shot"><button type="button"><img src="img/blissful-cover.jpg" alt="Blissful Living page cover: Where comfort meets affordability" loading="lazy"></button><figcaption><b>Page cover</b> · Blissful Living</figcaption></figure><figure class="shot"><button type="button"><img src="img/blissful-features.jpg" alt="Blissful Living features of our home collage" loading="lazy"></button><figcaption><b>Features collage</b> · Blissful Living</figcaption></figure><figure class="shot"><button type="button"><img src="img/blissful-rooms.jpg" alt="Blissful Living rooms collage" loading="lazy"></button><figcaption><b>Rooms collage</b> · Blissful Living</figcaption></figure></div>
+    </div>
+
+    <div class="wgroup" data-wcat="videos" id="work-videos">
+      <header><h2>Videos</h2><p>Animated designs and reels I edited, each with its music. Tap the speaker to hear it.</p></header>
+      <p class="wsub">Animated designs · Cecille's Grill House</p>
+      <div class="dtiles wvids"><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-crispy.mp4" poster="img/cec-crispy.jpg" muted loop playsinline preload="none" aria-label="Crispy sa gawas, juicy sa sulod animated design"></video></div><figcaption><b>Brand promise</b> · 1.1K views</figcaption></figure><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-team.mp4" poster="img/cec-team.jpg" muted loop playsinline preload="none" aria-label="Team asa ka? animated engagement post"></video></div><figcaption><b>Engagement post</b> · 328 views</figcaption></figure><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-libre.mp4" poster="img/cec-libre.jpg" muted loop playsinline preload="none" aria-label="Ako'y manlibre next time animated promo"></video></div><figcaption><b>Tag-a-friend promo</b> · 247 views</figcaption></figure><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-hear.mp4" poster="img/cec-hear.jpg" muted loop playsinline preload="none" aria-label="Can you hear it? animated lunch promo"></video></div><figcaption><b>Lunch promo</b></figcaption></figure><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-thanks.mp4" poster="img/cec-thanks.jpg" muted loop playsinline preload="none" aria-label="Daghang salamat, mga suki! animated Sunday post"></video></div><figcaption><b>Thank-you post</b> · Sunday</figcaption></figure></div>
+      <p class="wsub">Reels · Cecille's Grill House</p>
+      <div class="dtiles wvids reels"><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-reel-grill.mp4" poster="img/cec-reel-grill.jpg" muted loop playsinline preload="none" aria-label="Reel of lechon manok and liempo on the grill"></video></div><figcaption><b>Opening hours reel</b> · 2.4K views</figcaption></figure><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-reel-manok.mp4" poster="img/cec-reel-manok.jpg" muted loop playsinline preload="none" aria-label="Close-up reel of lechon manok on the rotisserie"></video></div><figcaption><b>Lechon manok reel</b> · 394 views</figcaption></figure><figure class="dtile"><div class="frame"><video class="loop" src="video/cec-reel-delicious.mp4" poster="img/cec-reel-delicious.jpg" muted loop playsinline preload="none" aria-label="Delicious reel of liempo on the grill"></video></div><figcaption><b>Payday reel</b></figcaption></figure></div>
+      <p class="wsub">Promo videos · Blissful Living</p>
+      <div class="vids">
+        <figure><video src="video/superhost.mp4" poster="img/poster-superhost.jpg" controls playsinline preload="none" aria-label="Airbnb Superhost thank-you video with guest reviews"></video><figcaption><b>Superhost thank-you video</b></figcaption></figure>
+        <figure><video src="video/chesterfield.mp4" poster="img/poster-chesterfield.jpg" controls playsinline preload="none" aria-label="Crafting every space property walkthrough video"></video><figcaption><b>Property walkthrough</b></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="wgroup" data-wcat="newsletter" id="work-newsletter">
+      <header><h2>Newsletter</h2><p>A sample monthly email newsletter for a real estate team.</p></header>
+      <div class="nlwrap">
+        <div class="nlframe"><div class="nlbar" aria-hidden="true"><i></i><i></i><i></i></div><div class="nlscroll" tabindex="0" aria-label="Scrollable preview of the December newsletter"><img src="img/newsletter.jpg" alt="December 2026 real estate newsletter with a year-end homeowner checklist, Palm Springs market update, holiday lights tour, local events, and team section. Agent names and contact details are blurred." loading="lazy"></div></div>
+        <div class="nlside">
+          <span class="tag">Sample</span>
+          <h3>December 2026 real estate newsletter</h3>
+          <p class="tagline">Scroll inside the preview to read the full email.</p>
+          <ul>
+            <li>Wrote the lead article, a five-step year-end checklist for homeowners</li>
+            <li>Explained the local market update in plain language for buyers and sellers</li>
+            <li>Planned the sections: holiday tour, team promo, local events, and team sign-off</li>
+            <li>Laid it out at email width with clear calls to action on each section</li>
+          </ul>
+          <p class="tagline">The agent's name, team members, phone numbers, license number, and office address are blurred for privacy.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wgroup" data-wcat="other" id="work-other">
+      <header><h2>Websites and AI</h2><p>Other projects I built and run on my own.</p></header>
+      <div class="wother">
+        <article class="wcard"><span class="tag soft">AI content</span><b class="big">8.9M</b><h3>AI drama pages</h3><p>Three Facebook pages of AI-made Tagalog drama series, with 106.5K followers combined. I write, generate, edit, and post every episode.</p><a href="#ai-pages">See the pages</a></article>
+        <article class="wcard"><span class="tag soft">Websites</span><b class="big">2</b><h3>Property listing websites</h3><p>Built two websites that present available properties with their due diligence reports.</p><a href="#projects">Read more</a></article>
+        <article class="wcard"><span class="tag soft">Illustrations</span><b class="big">2</b><h3>Healthcare workflow illustrations</h3><p>Mockups of an eligibility check and an authorization tracker that show how I handle patient benefits work.</p><a href="#healthcare-workflow">See the illustrations</a></article>
+      </div>
+    </div>
+
+    <a class="btn line" href="#about">Back to portfolio</a>
+  </div>
+</section>
+
+<section id="contact" class="contact gut">
+  <div class="in">
+    <div>
+      <h2>Need another pair of hands? Let's talk.</h2>
+      <p class="note">Tell me about the leads, projects, or daily operations you need covered, and we can discuss how I can support your business, wherever you are based.</p>
+      <a class="btn gold" href="https://calendar.app.google/Qt5SRnUYeSaTwJqM6" target="_blank" rel="noopener">Choose a time on my calendar</a>
+    </div>
+    <dl>
+      <div><dt>Email</dt><dd><span>eriamiejanetabes@gmail.com</span><button class="copy" type="button" data-copy="eriamiejanetabes@gmail.com">Copy</button></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/chemieeeyae" target="_blank" rel="noopener">linkedin.com/in/chemieeeyae</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><span>+63 970 229 6725</span><button class="copy" type="button" data-copy="+639702296725">Copy</button><a href="https://wa.me/639702296725" target="_blank" rel="noopener">Send a message</a></dd></div>
+      <div><dt>Location</dt><dd>Philippines</dd></div>
+      <div><dt>Hours</dt><dd>Any time zone</dd></div>
+    </dl>
+  </div>
+</section>
+
+<button class="totop" type="button" aria-label="Back to top">&uarr;</button>
+
+<dialog id="zoom" aria-label="Enlarged work sample">
+  <img id="zoom-img" alt="">
+  <form method="dialog"><span id="zoom-cap"></span><span class="znav"><button type="button" id="zprev" aria-label="Previous image">&larr;</button><button type="button" id="znext" aria-label="Next image">&rarr;</button><button type="submit">Close</button></span></form>
+</dialog>
+
+<script>
+(function () {
+  var d = document.getElementById('zoom'), im = document.getElementById('zoom-img'), cap = document.getElementById('zoom-cap');
+  document.querySelectorAll('.shot button').forEach(function (b) {
+    b.setAttribute('aria-label', 'Enlarge image');
+    b.addEventListener('click', function () {
+      var i = b.querySelector('img'), c = b.parentNode.querySelector('figcaption');
+      im.src = i.src; im.alt = i.alt; cap.textContent = c ? c.textContent : '';
+      if (d.showModal) d.showModal();
+    });
+  });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('fx');
+
+    var count = function (el) {
+      var m = el.textContent.match(/^(\d+)(.*)$/);
+      if (!m) return;
+      var end = +m[1], start = Math.round(end * .6), t0 = null;
+      (function tick(t) {
+        if (t0 === null) t0 = t;
+        var p = Math.min((t - t0) / 1100, 1), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = (p < 1 ? Math.round(start + (end - start) * e) : end) + m[2];
+        if (p < 1) requestAnimationFrame(tick);
+      })(performance.now());
+    };
+    var countObserver = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        countObserver.unobserve(e.target);
+        count(e.target);
+      });
+    }, { threshold: .6 });
+    document.querySelectorAll('.results dd, .nums dd, .proof b').forEach(function (el) { countObserver.observe(el); });
+
+    var revealObserver = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        revealObserver.unobserve(e.target);
+        e.target.classList.add('inview');
+      });
+    }, { threshold: .08 });
+    document.querySelectorAll('.top, .head, .lead, .sub > h3, .gallery > .shot, .studio-head, .studio-row > .shot, .steps > li, .split, .guide li, .fix-list > li, .case, .mock, .chips, .ai-total, .aicard, .table, .toolgroup, .vids > figure, .contact .in > *').forEach(function (el) {
+      if (el.matches('.gallery > .shot, .studio-row > .shot, .steps > li, .guide li, .fix-list > li')) {
+        var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+        el.style.setProperty('--d', (i % 6) * .07 + 's');
+      }
+      revealObserver.observe(el);
+    });
+
+    var track = document.querySelector('.track');
+    if (track) {
+      var copy = track.firstElementChild.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      track.appendChild(copy);
+    }
+
+    var bar = document.querySelector('.progress'), ticking = false;
+    var paint = function () {
+      var max = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(scrollY / max, 1) : 0) + ')';
+      ticking = false;
+    };
+    addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(paint); }
+    }, { passive: true });
+    paint();
+  }
+  var home = document.getElementById('home'), tools = document.getElementById('tools'), contact = document.getElementById('contact'), work = document.getElementById('work');
+  var back = document.getElementById('pageback'), crumb = document.getElementById('crumb');
+  var kids = [].slice.call(home.children), mainEl = home.querySelector('main'), guide = document.getElementById('experience');
+  var PAGES = {
+    'case-studies': { title: 'Case studies', show: [document.getElementById('case-studies')] },
+    'experience': { title: 'Experience', show: [guide, mainEl] },
+    'design': { title: 'Design', show: [document.getElementById('design')] },
+    'testimonials': { title: 'Testimonials', show: [document.getElementById('testimonials')] },
+    'tools': { title: 'Tools', show: [] },
+    'work': { title: 'Projects', show: [] },
+    'contact': { title: 'Contact', show: [] }
+  };
+  function pageFor(h) {
+    if (PAGES[h]) return h;
+    var w = h && document.getElementById(h);
+    if (w && work.contains(w)) return 'work';
+    var e = h && document.getElementById(h);
+    if (e && (mainEl.contains(e) || guide.contains(e))) return 'experience';
+    return null;
+  }
+  function setNav(pg) {
+    document.querySelectorAll('.links a').forEach(function (a) {
+      var on = pg && a.getAttribute('href') === '#' + pg;
+      a.classList.toggle('on', !!on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  }
+  var first = true;
+  function route() {
+    var h = decodeURIComponent(location.hash.slice(1)), pg = pageFor(h);
+    var motionOk = matchMedia('(prefers-reduced-motion: no-preference)').matches;
+    [].forEach.call(document.querySelectorAll('[data-pgshow]'), function (x) { x.removeAttribute('data-pgshow'); });
+    if (pg) {
+      document.body.setAttribute('data-page', pg);
+      var cfg = PAGES[pg];
+      home.hidden = pg === 'tools' || pg === 'contact' || pg === 'work';
+      kids.forEach(function (k) { k.hidden = cfg.show.indexOf(k) < 0; });
+      tools.hidden = pg !== 'tools'; work.hidden = pg !== 'work';
+      back.hidden = false; crumb.textContent = cfg.title;
+      (pg === 'tools' ? [tools] : pg === 'work' ? [work] : pg === 'contact' ? [contact] : cfg.show).forEach(function (x) { x.setAttribute('data-pgshow', ''); });
+      document.title = cfg.title + ' · Cheramie Etabes';
+      setNav(pg);
+      var target = h !== pg && document.getElementById(h);
+      if (target) { requestAnimationFrame(function () { target.scrollIntoView(); }); }
+      else scrollTo(0, 0);
+    } else {
+      document.body.removeAttribute('data-page');
+      home.hidden = false; kids.forEach(function (k) { k.hidden = false; }); tools.hidden = true; work.hidden = true; back.hidden = true;
+      document.title = 'Cheramie Etabes Portfolio';
+      setNav(null);
+      var e = h && document.getElementById(h);
+      if (e && h !== 'about') requestAnimationFrame(function () { e.scrollIntoView(); });
+      else if (!first) scrollTo(0, 0);
+    }
+    if (!first && motionOk) { document.body.classList.remove('pg-in'); void document.body.offsetWidth; document.body.classList.add('pg-in'); }
+    first = false;
+  }
+  addEventListener('hashchange', route);
+  route();
+  function settleTop() {
+    var pg = document.body.getAttribute('data-page'), h = decodeURIComponent(location.hash.slice(1));
+    if (pg && h === pg) scrollTo(0, 0);
+  }
+  addEventListener('load', function () { settleTop(); setTimeout(settleTop, 60); });
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(b.dataset.copy).then(function () { done('Copied'); }, function () { select(b); });
+      } else { select(b); }
+    });
+  });
+  function select(b) {
+    var s = getSelection(), r = document.createRange();
+    r.selectNodeContents(b.previousElementSibling); s.removeAllRanges(); s.addRange(r);
+  }
+})();
+</script>
+
+<script>
+(function () {
+  var motion = matchMedia('(prefers-reduced-motion: no-preference)').matches;
+  function vis(el) { return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length); }
+
+  /* Help finder tabs */
+  var tabs = [].slice.call(document.querySelectorAll('#finder [role="tab"]'));
+  function pick(t, focus) {
+    tabs.forEach(function (x) {
+      var on = x === t, p = document.getElementById(x.getAttribute('aria-controls'));
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; p.hidden = !on;
+      if (on && motion) { p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap'); }
+    });
+    if (focus) t.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(t); });
+    t.addEventListener('keydown', function (e) {
+      var k = e.key, n = k === 'ArrowRight' ? i + 1 : k === 'ArrowLeft' ? i - 1 : k === 'Home' ? 0 : k === 'End' ? tabs.length - 1 : null;
+      if (n === null) return; e.preventDefault(); pick(tabs[(n + tabs.length) % tabs.length], true);
+    });
+  });
+
+  /* Case study filter */
+  var cchips = [].slice.call(document.querySelectorAll('.casechips .chip')), cases = [].slice.call(document.querySelectorAll('.case[data-cat]'));
+  cchips.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.f;
+      cchips.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      cases.forEach(function (c) {
+        var show = f === 'all' || c.dataset.cat === f;
+        c.hidden = !show;
+        if (show && motion) { c.classList.remove('swap'); void c.offsetWidth; c.classList.add('swap'); }
+      });
+    });
+  });
+
+  /* Tool search */
+  var q = document.getElementById('tq'), cnt = document.getElementById('tcount'), none = document.getElementById('tnone');
+  if (q) {
+    var items = [].slice.call(document.querySelectorAll('.toollist li'));
+    items.forEach(function (li) { li._b = li.querySelector('b').textContent; li._t = li.textContent.toLowerCase(); });
+    var total = items.length;
+    q.addEventListener('input', function () {
+      var v = q.value.trim().toLowerCase(), shown = 0;
+      items.forEach(function (li) {
+        var m = !v || li._t.indexOf(v) > -1, b = li.querySelector('b');
+        li.hidden = !m; if (m) shown++;
+        var i = v ? li._b.toLowerCase().indexOf(v) : -1;
+        b.textContent = '';
+        if (i > -1) {
+          b.appendChild(document.createTextNode(li._b.slice(0, i)));
+          var mk = document.createElement('mark'); mk.textContent = li._b.slice(i, i + v.length); b.appendChild(mk);
+          b.appendChild(document.createTextNode(li._b.slice(i + v.length)));
+        } else b.textContent = li._b;
+      });
+      document.querySelectorAll('.toolgroup').forEach(function (g) { g.hidden = !g.querySelector('.toollist li:not([hidden])'); });
+      cnt.textContent = v ? 'Showing ' + shown + ' of ' + total + ' tools' : 'Showing all ' + total + ' tools';
+      none.hidden = shown > 0;
+    });
+  }
+
+  /* Lightbox: previous / next, arrow keys, swipe */
+  var d = document.getElementById('zoom'), im = document.getElementById('zoom-img'), cap = document.getElementById('zoom-cap'), list = [], cur = 0;
+  function show(i) {
+    cur = (i + list.length) % list.length;
+    var b = list[cur], img = b.querySelector('img'), c = b.parentNode.querySelector('figcaption');
+    im.src = img.src; im.alt = img.alt;
+    cap.textContent = (c ? c.textContent + ' · ' : '') + (cur + 1) + ' of ' + list.length;
+  }
+  document.querySelectorAll('.shot button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      list = [].slice.call(document.querySelectorAll('.shot button')).filter(vis);
+      show(list.indexOf(b));
+    });
+  });
+  document.getElementById('zprev').addEventListener('click', function () { show(cur - 1); });
+  document.getElementById('znext').addEventListener('click', function () { show(cur + 1); });
+  d.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+  });
+  var sx = null;
+  im.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  im.addEventListener('touchend', function (e) {
+    if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; sx = null;
+    if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1));
+  });
+
+  /* Rotating focus words */
+  var rot = document.querySelector('.rot');
+  if (rot && motion) {
+    var words = rot.dataset.words.split('|'), wi = 0;
+    setInterval(function () {
+      rot.classList.add('out');
+      setTimeout(function () { wi = (wi + 1) % words.length; rot.textContent = words[wi]; rot.classList.remove('out'); }, 300);
+    }, 2600);
+  }
+
+  /* Active nav link */
+  var links = [].slice.call(document.querySelectorAll('.links a[href^="#"]')), map = {};
+  links.forEach(function (a) { var s = document.getElementById(a.getAttribute('href').slice(1)); if (s) map[s.id] = a; });
+  if ('IntersectionObserver' in window) {
+    var navObs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting || document.body.hasAttribute('data-page')) return;
+        links.forEach(function (a) { a.classList.remove('on'); a.removeAttribute('aria-current'); });
+        var a = map[e.target.id]; a.classList.add('on'); a.setAttribute('aria-current', 'true');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    Object.keys(map).forEach(function (id) { navObs.observe(document.getElementById(id)); });
+  }
+
+  /* Back to top */
+  var top = document.querySelector('.totop'), tk = false;
+  function upd() {
+    top.classList.toggle('show', scrollY > 900);
+    var a = document.getElementById('design');
+    if (a && !document.body.hasAttribute('data-page') && scrollY < a.offsetTop - innerHeight / 2) links.forEach(function (l) { l.classList.remove('on'); l.removeAttribute('aria-current'); });
+    tk = false;
+  }
+  addEventListener('scroll', function () { if (!tk) { tk = true; requestAnimationFrame(upd); } }, { passive: true });
+  top.addEventListener('click', function () {
+    if (document.body.hasAttribute('data-page')) { scrollTo({ top: 0, behavior: motion ? 'smooth' : 'auto' }); return; }
+    history.replaceState(null, '', location.pathname + location.search);
+    scrollTo({ top: 0, behavior: motion ? 'smooth' : 'auto' });
+    var b = document.querySelector('.brand'); if (b) b.focus({ preventScroll: true });
+  });
+  upd();
+
+  /* Pointer effects: card spotlight and portrait tilt */
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.fix, .case').forEach(function (c) {
+      c.addEventListener('pointermove', function (e) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+    var hero = document.querySelector('.hero'), stage = document.querySelector('.stage');
+    if (hero && stage && motion) {
+      hero.addEventListener('pointermove', function (e) {
+        var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        stage.style.transform = 'perspective(900px) rotateY(' + (x * 8).toFixed(2) + 'deg) rotateX(' + (-y * 6).toFixed(2) + 'deg)';
+      });
+      hero.addEventListener('pointerleave', function () { stage.style.transform = ''; });
+    }
+  }
+})();
+</script>
+
+<script>
+(function () {
+  if (!matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  /* Portrait parallax on scroll */
+  var face = document.querySelector('.face'), hero = document.querySelector('.hero'), pt = false;
+  function par() { if (scrollY < innerHeight * 1.2) face.style.translate = '0 ' + (scrollY * .12).toFixed(1) + 'px'; pt = false; }
+  if (face) addEventListener('scroll', function () { if (!pt) { pt = true; requestAnimationFrame(par); } }, { passive: true });
+
+  /* Click ripple on buttons */
+  document.querySelectorAll('.btn').forEach(function (b) {
+    b.addEventListener('pointerdown', function (e) {
+      var r = b.getBoundingClientRect(), s = document.createElement('span');
+      s.className = 'rip'; s.style.left = (e.clientX - r.left) + 'px'; s.style.top = (e.clientY - r.top) + 'px';
+      b.appendChild(s); setTimeout(function () { s.remove(); }, 650);
+    });
+  });
+
+  if (!fine) return;
+
+  /* Magnetic buttons */
+  document.querySelectorAll('.btn, .totop').forEach(function (b) {
+    b.addEventListener('pointermove', function (e) {
+      var r = b.getBoundingClientRect(), x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
+      b.style.translate = (x * .18).toFixed(1) + 'px ' + (y * .3).toFixed(1) + 'px';
+    });
+    b.addEventListener('pointerleave', function () { b.style.translate = ''; });
+  });
+
+  /* 3D tilt on problem cards */
+  document.querySelectorAll('.fix').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      c.style.transform = 'perspective(700px) translateY(-6px) rotateX(' + (-y * 10).toFixed(2) + 'deg) rotateY(' + (x * 12).toFixed(2) + 'deg)';
+    });
+    c.addEventListener('pointerleave', function () { c.style.transform = ''; });
+  });
+
+  /* Cursor ring */
+  var cur = document.createElement('div'); cur.className = 'cursor'; cur.setAttribute('aria-hidden', 'true'); document.body.appendChild(cur);
+  var mx = -100, my = -100, cx = -100, cy = -100, running = false;
+  function loop() {
+    cx += (mx - cx) * .2; cy += (my - cy) * .2;
+    cur.style.transform = 'translate(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px)';
+    if (Math.abs(mx - cx) > .3 || Math.abs(my - cy) > .3) requestAnimationFrame(loop); else running = false;
+  }
+  addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    mx = e.clientX; my = e.clientY; cur.classList.add('on');
+    cur.classList.toggle('big', !!e.target.closest('a, button, input, video, .shot'));
+    if (!running) { running = true; requestAnimationFrame(loop); }
+  }, { passive: true });
+  document.addEventListener('pointerleave', function () { cur.classList.remove('on'); });
+  var zd = document.getElementById('zoom');
+  if (zd) { new MutationObserver(function () { cur.style.display = zd.open ? 'none' : ''; }).observe(zd, { attributes: true, attributeFilter: ['open'] }); }
+})();
+</script>
+
+<script>
+(function () {
+  var vids = [].slice.call(document.querySelectorAll('video.loop'));
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var spk = '<svg class="off-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><span>Sound</span>';
+  function soundOff(v) { v.muted = true; if (v._s) v._s.setAttribute('aria-pressed', 'false'); }
+  vids.forEach(function (v) {
+    var f = v.parentNode, b = document.createElement('button'), s = document.createElement('button');
+    v.muted = true;
+    b.type = 'button'; b.className = 'vplay'; b.setAttribute('aria-label', 'Play video');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg>';
+    s.type = 'button'; s.className = 'vsound'; s.setAttribute('aria-pressed', 'false'); s.setAttribute('aria-label', 'Sound'); s.innerHTML = spk;
+    f.appendChild(b); f.appendChild(s); v._s = s;
+    v.addEventListener('play', function () { f.classList.add('playing'); b.setAttribute('aria-label', 'Pause video'); });
+    v.addEventListener('pause', function () { f.classList.remove('playing'); b.setAttribute('aria-label', 'Play video'); });
+    v._user = false;
+    function go() { v._user = false; var p = v.play(); if (p && p.catch) p.catch(function () { soundOff(v); v.play().catch(function () { v.controls = true; }); }); }
+    function toggle(e) { e.preventDefault(); e.stopPropagation(); if (v.paused) go(); else { v._user = true; v.pause(); } }
+    b.addEventListener('click', toggle);
+    v.addEventListener('click', toggle);
+    s.addEventListener('click', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      if (v.muted) {
+        vids.forEach(function (o) { if (o !== v) soundOff(o); });
+        v.muted = false; s.setAttribute('aria-pressed', 'true'); v.currentTime = 0; go();
+      } else soundOff(v);
+    });
+  });
+  if (still || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) { if (!v._user) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+      else { v.pause(); soundOff(v); }
+    });
+  }, { threshold: .3 });
+  vids.forEach(function (v) { io.observe(v); });
+})();
+</script>
+<script>
+(function () {
+  var chips = [].slice.call(document.querySelectorAll('.workchips .chip')), groups = [].slice.call(document.querySelectorAll('.wgroup'));
+  chips.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.w;
+      chips.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      groups.forEach(function (g) { g.hidden = !(f === 'all' || g.dataset.wcat === f); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
